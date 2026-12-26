@@ -152,6 +152,14 @@ Each bundle includes
 archives for both x86 and x64. This supplies the native build toolchain without
 requiring a separate Go or LLVM installation.
 
+The bundled toolchain is limited to the LLVM backend tools and their required
+DLLs, driver configuration, and x86/x64 CRT, Windows import libraries and compiler
+builtins used by `vbvai`. C/C++ headers, ARM targets, debuggers, Python, analyzers
+and sanitizers are omitted. Upstream licenses and notices remain in place;
+`build.json` lists the shipped toolchain files. The release smoke check builds and
+runs both targets at O0/O2 after relocation with a restricted PATH, checks the
+exposed native tools, and runs a test module for targets the compiler host can run.
+
 When using a bundle, extract the entire archive and keep its `bin`, `toolchain`,
 and `runtime` directories together. Add `bin` to your `PATH`, or invoke
 `bin/vbvai.exe` directly. Use `-target windows/386` or `-target windows/amd64`

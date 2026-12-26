@@ -70,6 +70,60 @@ def toolchain_archive(pin, asset, cache, download):
     return archive
 
 
+def package_toolchain(toolchain, destination, pin):
+    # Release compilation consumes LLVM IR and prebuilt runtimes, not C/C++
+    # sources. Keep the driver configuration and internal/nativebuild's link
+    # inputs, including Clang's default MinGW CRT libraries.
+    major = pin["llvm"].split(".")[0]
+    files = {"bin/clang.exe", f"bin/clang-{major}.exe", "bin/ld.lld.exe", "bin/llvm-ar.exe",
+             "bin/mingw32-common.cfg", "bin/i686-w64-windows-gnu.cfg",
+             "bin/x86_64-w64-windows-gnu.cfg"}
+    libraries = ("mingw32", "mingwex", "moldname", "msvcrt", "unwind",
+                 "advapi32", "shell32", "kernel32", "ole32", "oleaut32",
+                 "uuid", "user32", "gdi32")
+    for target, builtins in (("i686", "i386"), ("x86_64", "x86_64")):
+        directory = f"{target}-w64-mingw32/lib"
+        files.update(f"{directory}/{name}" for name in ("crt2.o", "crtbegin.o", "crtend.o"))
+        # Static unwind support avoids a toolchain DLL dependency in applications.
+        files.update(f"{directory}/lib{name}.a" for name in libraries)
+        files.add(f"lib/clang/{major}/lib/windows/libclang_rt.builtins-{builtins}.a")
+
+    # Follow host DLL imports for either host architecture. readobj is build-only;
+    # system DLLs stay supplied by Windows.
+    tools = toolchain / "bin"
+    pending = [path for path in sorted(files) if path.endswith(".exe")]
+    while pending:
+        path = pending.pop()
+        imports = subprocess.check_output(
+            [str(tools / "llvm-readobj.exe"), "--coff-imports", str(toolchain / path)],
+            text=True, encoding="utf-8")
+        for name in re.findall(r"^  Name: (.+)$", imports, re.MULTILINE):
+            name = name.strip()
+            dependency = "bin/" + name
+            if (tools / name).is_file():
+                if dependency not in files:
+                    files.add(dependency)
+                    pending.append(dependency)
+            elif name.lower().startswith("lib"):
+                raise ValueError(f"missing toolchain DLL dependency: {name}")
+
+    # Preserve upstream license/notice files in their original locations.
+    licenses = {path.relative_to(toolchain).as_posix() for path in toolchain.rglob("*")
+                if path.is_file() and path.name.lower().startswith(
+                    ("license", "copying", "copyright", "notice"))}
+    if not licenses:
+        raise ValueError("upstream license files are missing")
+    files.update(licenses)
+    for name in sorted(files):
+        source = toolchain / name
+        if not source.is_file():
+            raise ValueError(f"pinned package is missing {name}")
+        output = destination / name
+        output.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, output)
+    return sorted(files)
+
+
 def runtime_archives(source, toolchain, bundle, symbols, work, jobs):
     runtime = source / "runtime"
     sources = (runtime / "sources.txt").read_text(encoding="utf-8").split()
@@ -136,6 +190,7 @@ def smoke(archive, work, version):
     extract(archive, relocated)
     installation, = relocated.iterdir()
     compiler = installation / "bin/vbvai.exe"
+    host = json.loads((installation / "build.json").read_text(encoding="utf-8"))["host"]
     project = work / "basic smoke"
     project.mkdir()
     (project / "Main.bas").write_text('''Option Explicit
@@ -147,6 +202,16 @@ Public Function Main() As Long
     Debug.Print "vbvai bundle smoke"
     Main = 42
 End Function
+''', encoding="utf-8")
+    tests = work / "test smoke"
+    tests.mkdir()
+    (tests / "Tests.bas").write_text('''Option Explicit
+'@TestModule
+Private Assert As New Rubberduck.AssertClass
+'@TestMethod
+Public Sub Addition()
+    Assert.AreEqual CLng(4), CLng(2 + 2)
+End Sub
 ''', encoding="utf-8")
     env = dict(os.environ)
     # Windows os.environ uppercases keys; the copied dict is case-sensitive.
@@ -160,6 +225,8 @@ End Function
     if reported.stdout.strip() != expected:
         raise ValueError(f"bundle compiler version mismatch: expected {expected!r}, got {reported.stdout!r}")
     print(reported.stdout.strip(), flush=True)
+    for tool in ("clang", "llvm-ar", "ld.lld"):
+        run([compiler, "tool", tool, "--version"], cwd=work, env=env)
     for arch in TARGETS:
         for level in ("O0", "O2"):
             output = work / f"smoke-{arch}-{level}.exe"
@@ -171,6 +238,15 @@ End Function
             if result.returncode != 42 or b"vbvai bundle smoke" not in result.stderr:
                 raise ValueError(f"windows/{arch} {level} bundle smoke failed: {result}")
             print(f"PASS relocated windows/{arch} {level}", flush=True)
+        # The CLI permits run/test of amd64 only from an amd64 compiler host.
+        if arch == "amd64" and host == "windows/386":
+            continue
+        result = subprocess.run(
+            [str(compiler), "test", f"-target=windows/{arch}", "-O2", "-strip", str(tests)],
+            cwd=work, env=env, capture_output=True, text=True, check=True, timeout=120)
+        if "1 tests: 1 passed" not in result.stdout:
+            raise ValueError(f"windows/{arch} test smoke failed: {result}")
+        print(f"PASS relocated windows/{arch} test module", flush=True)
 
 
 def build(args, pin, asset, source, work):
@@ -181,17 +257,11 @@ def build(args, pin, asset, source, work):
     for name in ("clang.exe", "ld.lld.exe", "llvm-ar.exe", "llvm-strip.exe"):
         if not (toolchain / "bin" / name).is_file():
             raise ValueError(f"pinned package is missing bin/{name}")
-    licenses = [path for path in toolchain.rglob("*") if path.is_file() and
-                path.name.lower().startswith(("license", "copying", "copyright"))]
-    if not licenses:
-        raise ValueError("upstream license files are missing")
     name = f"vbvai-{args.version}-windows-{args.host_arch}"
     bundle, symbols = work / name, work / (name + "-symbols")
     (bundle / "bin").mkdir(parents=True)
     (symbols / "bin").mkdir(parents=True)
-    # Retain the upstream layout, support DLLs, resource files, all target CRTs,
-    # compiler-rt libraries and license files. Trim only after clean-host testing.
-    shutil.copytree(toolchain, bundle / "toolchain")
+    toolchain_files = package_toolchain(toolchain, bundle / "toolchain", pin)
     archives = runtime_archives(source, toolchain, bundle, symbols, work / "objects", args.jobs)
     manifest = {"version": 1, "toolchain": f'llvm-mingw-{pin["release"]}-{pin["crt"]}',
                 "crt": pin["crt"], "optimization": "O2", "archives": archives}
@@ -203,7 +273,7 @@ def build(args, pin, asset, source, work):
              "-o", output / "bin/vbvai.exe", "./cmd/vbvai"], cwd=source, env=env)
     root = source if (source / "LICENSE").is_file() else source.parent
     metadata = {"version": args.version, "host": "windows/" + args.host_arch,
-                "toolchain": pin, "asset": asset,
+                "toolchain": pin, "asset": asset, "toolchain_files": toolchain_files,
                 "commit": os.environ.get("GITHUB_SHA", "unknown"),
                 "go": subprocess.check_output(["go", "version"], text=True).strip()}
     goroot = Path(subprocess.check_output(["go", "env", "GOROOT"], text=True).strip())
@@ -231,7 +301,9 @@ is independent of the prebuilt runtime's O2 optimization.
 Unused sections are removed during linking; symbol stripping is opt-in with
 `-strip`. Use `-work` to keep application IR and object files. The separate symbols
 ZIP contains the unstripped compiler and runtime archives with debug information.
-The toolchain is initially untrimmed; its licenses and notices remain in place.
+The toolchain contains only the compiler backend and x86/x64 link inputs.
+C/C++ headers, other targets, debuggers, analyzers and sanitizers are omitted.
+Upstream licenses and notices remain in place; build.json lists the shipped files.
 See build.json for pinned toolchain provenance. No clean-Windows certification
 is implied by the CI smoke test; hosted runners also have development tools.
 ''', encoding="utf-8")
