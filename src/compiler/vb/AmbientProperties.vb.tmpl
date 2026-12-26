@@ -1,0 +1,76 @@
+{{- $font := or . "VB.StdFont" -}}
+Option Explicit
+Private HostName As String
+Private HostSurface As VB.PictureBox
+
+Friend Sub VambasAttach(ByVal surface As VB.PictureBox, ByVal value As String)
+    Set HostSurface = surface
+    HostName = value
+End Sub
+
+Public Property Get DisplayName() As String
+    DisplayName = HostName
+End Property
+Public Property Get UserMode() As Boolean
+    UserMode = True
+End Property
+' A copy of the font of the form or UserControl that has this control in its designer file.
+Public Property Get Font() As {{$font}}
+    Dim current As Object
+    If Not (HostSurface Is Nothing) Then Set current = HostSurface.VambasOwnerFont
+    Set Font = VambasCopyFont(current)
+End Property
+' The font of a control whose designer file has none.
+Friend Function VambasCreateFont() As {{$font}}
+    Set VambasCreateFont = VambasCopyFont(Nothing)
+End Function
+Private Function VambasCopyFont(ByVal source As Object) As {{$font}}
+    Dim candidate As New {{$font}}
+    If source Is Nothing Then Set source = New VB.StdFont
+    candidate.Name = source.Name
+    candidate.Size = source.Size
+    candidate.Charset = source.Charset
+    candidate.Weight = source.Weight
+    candidate.Italic = source.Italic
+    candidate.Underline = source.Underline
+    candidate.Strikethrough = source.Strikethrough
+    Set VambasCopyFont = candidate
+End Function
+Public Property Get BackColor() As Long
+    BackColor = vbButtonFace
+    If Not (HostSurface Is Nothing) Then BackColor = HostSurface.VambasAmbientBackColor
+End Property
+Public Property Get ForeColor() As Long
+    ForeColor = vbButtonText
+    If Not (HostSurface Is Nothing) Then ForeColor = HostSurface.VambasAmbientForeColor
+End Property
+Public Property Get LocaleID() As Long
+    If HostSurface Is Nothing Then VBA.Err.Raise 398
+    LocaleID = HostSurface.VambasLocaleID
+End Property
+' Forms have constant values for these.
+Public Property Get TextAlign() As Integer
+End Property
+Public Property Get MessageReflect() As Boolean
+    MessageReflect = True
+End Property
+Public Property Get SupportsMnemonics() As Boolean
+    SupportsMnemonics = True
+End Property
+Public Property Get ShowGrabHandles() As Boolean
+End Property
+Public Property Get ShowHatching() As Boolean
+End Property
+Public Property Get UIDead() As Boolean
+End Property
+Public Property Get DisplayAsDefault() As Boolean
+    If Not (HostSurface Is Nothing) Then DisplayAsDefault = HostSurface.VambasDisplayAsDefault
+End Property
+' The name of the container's ScaleMode.
+Public Property Get ScaleUnits() As String
+    If HostSurface Is Nothing Then VBA.Err.Raise 398
+    ScaleUnits = VBA.Choose(HostSurface.VambasContainerScaleMode + 1, "User", "Twip", "Point", "Pixel", "Character", "Inch", "Millimeter", "Centimeter")
+End Property
+Public Property Get RightToLeft() As Boolean
+    RightToLeft = False
+End Property

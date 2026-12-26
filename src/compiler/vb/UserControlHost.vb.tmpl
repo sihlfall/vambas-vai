@@ -1,0 +1,118 @@
+{{- if .Available -}}
+Private WithEvents VambasPropertySource As VB.UserControl
+
+Private Property Get VambasHost() As VB.UserControl
+    If VambasPropertySource Is Nothing Then Set VambasPropertySource = New VB.UserControl
+    Set VambasHost = VambasPropertySource
+End Property
+
+Private Sub VambasPropertySource_VambasPropertyChanged(ByVal PropertyName As String)
+    VambasPropertySource.VambasNotifyPropertyChanged Me, PropertyName
+End Sub
+
+{{end -}}
+Private Property Get UserControl() As VB.UserControl
+{{- if .Available}}
+    Set UserControl = VambasHost
+{{- end}}
+End Property
+{{- range .Implicit}}
+Private Property Get {{.Member}}() As {{.Value}}
+{{- if $.Available}}
+    {{if .Object}}Set {{end}}{{.Member}} = VambasHost.{{.Member}}
+{{- end}}
+End Property
+{{- if .Let}}
+Private Property {{if .Object}}Set{{else}}Let{{end}} {{.Member}}(ByVal value As {{.Value}})
+{{- if $.Available}}
+    {{if .Object}}Set {{end}}VambasHost.{{.Member}} = value
+{{- end}}
+End Property
+{{- end}}
+{{- end}}
+{{- if .Cls}}
+Private Sub Cls()
+{{- if .Available}}
+    VambasHost.Cls
+{{- end}}
+End Sub
+{{- end}}
+{{- if .Point}}
+Private Function Point(ByVal X As Single, ByVal Y As Single) As Long
+{{- if .Available}}
+    Point = VambasHost.Point(X, Y)
+{{- end}}
+End Function
+{{- end}}
+{{- if .ScaleX}}
+Private Function ScaleX(ByVal Width As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+{{- if .Available}}
+    ScaleX = VambasHost.ScaleX(Width, FromScale, ToScale)
+{{- end}}
+End Function
+{{- end}}
+{{- if .ScaleY}}
+Private Function ScaleY(ByVal Height As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+{{- if .Available}}
+    ScaleY = VambasHost.ScaleY(Height, FromScale, ToScale)
+{{- end}}
+End Function
+{{- end}}
+{{- if .Picture}}
+Private Property Get Picture() As Object
+{{- if .Available}}
+    Set Picture = VambasHost.Picture
+{{- end}}
+End Property
+Private Property Set Picture(ByVal value As Object)
+{{- if .Available}}
+    Set VambasHost.Picture = value
+{{- end}}
+End Property
+Private Property Let Picture(ByVal value As Object)
+{{- if .Available}}
+    Set VambasHost.Picture = value
+{{- end}}
+End Property
+{{- end}}
+{{- if .PaintPicture}}
+Private Sub PaintPicture(ByVal Picture As Object, ByVal X1 As Single, ByVal Y1 As Single, Optional ByVal Width1 As Variant, Optional ByVal Height1 As Variant, Optional ByVal X2 As Variant, Optional ByVal Y2 As Variant, Optional ByVal Width2 As Variant, Optional ByVal Height2 As Variant, Optional ByVal Opcode As Variant)
+{{- if .Available}}
+    VambasHost.PaintPicture Picture, X1, Y1, Width1, Height1, X2, Y2, Width2, Height2, Opcode
+{{- end}}
+End Sub
+{{- end}}
+{{- if .TextWidth}}
+Private Function TextWidth(ByVal Str As String) As Single
+{{- if .Available}}
+    TextWidth = VambasHost.TextWidth(Str)
+{{- end}}
+End Function
+{{- end}}
+{{- if .TextHeight}}
+Private Function TextHeight(ByVal Str As String) As Single
+{{- if .Available}}
+    TextHeight = VambasHost.TextHeight(Str)
+{{- end}}
+End Function
+{{- end}}
+{{- if .Font}}
+Private Property Get Font() As Object
+{{- if .Available}}
+    Set Font = VambasHost.Font
+{{- end}}
+End Property
+Private Property Set Font(ByVal value As Object)
+{{- if .Available}}
+    Set VambasHost.Font = value
+{{- end}}
+End Property
+{{- end}}
+{{- if .PropertyChanged}}
+
+Private Sub PropertyChanged(Optional ByVal PropertyName As String = "")
+{{- if .Available}}
+    UserControl.PropertyChanged PropertyName
+{{- end}}
+End Sub
+{{- end}}

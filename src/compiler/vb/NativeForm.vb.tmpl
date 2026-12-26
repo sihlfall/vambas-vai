@@ -1,0 +1,1078 @@
+{{- /*
+Members appended to each native .frm module (text/template, see forms.go).
+The lifecycle logic lives in VambasFormSite.cls; this template only holds
+what must be per form: typed control fields and getters, event forwarders,
+the VambasFormHooks implementation and the form's public members.
+Inserted values are validated identifiers and VB literals.
+*/ -}}
+Implements VB.VambasFormHooks
+Public Event Resize()
+Private VambasSite As New VB.VambasFormSite
+Private WithEvents VambasNative As VB.NativeForm
+Private VambasMembers As VB.ControlsCollection
+{{- range .ControlArrays}}
+Private VambasGroup{{.Name}} As {{.Type}}
+{{- end}}
+{{- range .Controls}}
+Private {{if .WithEvents}}WithEvents {{end}}VambasControl{{.Name}} As {{.Type}}
+{{- end}}
+{{range $control := .Controls}}
+{{- if and .Getter (not .Indexed)}}
+Public Property Get {{.PublicName}}() As {{if .Local}}VB.VBControlExtender{{else}}{{.Type}}{{end}}
+VambasLoad
+Set {{.PublicName}} = VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}
+End Property
+{{- end}}
+{{end}}
+{{- range .ControlArrays}}
+Public Property Get {{.Name}}() As {{.Type}}
+VambasLoad
+Set {{.Name}} = VambasGroup{{.Name}}
+End Property
+{{- end}}
+Private Sub VambasFormHooks_CreateControls(ByVal native As VB.NativeForm)
+Set VambasNative = native
+Set VambasMembers = New VB.ControlsCollection
+{{- if .MDI}}
+native.VambasUseMDIFrame
+{{- end}}
+{{- if .VB6}}
+native.VambasUseVB6WindowClass
+{{- end}}
+{{- range .Form}}
+native.{{.Member}} = {{.Value}}
+{{- end}}
+native.VambasSiteOwner Me
+{{- range .ControlArrays}}
+If VambasGroup{{.Name}} Is Nothing Then Set VambasGroup{{.Name}} = New {{.Type}}
+VambasMembers.VambasRegisterGroup "{{.Name}}", VambasGroup{{.Name}}
+{{- end}}
+{{- if .HasLocalControls}}
+Dim VambasPropertyBag As VB.PropertyBag
+{{- end}}
+{{- range $control := .Controls}}
+{{- if .Local}}
+VB.VambasPrepareSite {{.Parent}}.AddPictureBox(), "{{.PublicName}}"{{if .Indexed}}, {{.Index}}{{end}}
+Set VambasControl{{.Name}} = New {{.Type}}
+{{- else}}
+Set VambasControl{{.Name}} = New {{.Type}}
+{{.Parent}}.AttachChild VambasControl{{.Name}}
+VambasControl{{.Name}}.VambasIdentify "{{.PublicName}}", {{if .Indexed}}{{.Index}}{{else}}-1{{end}}
+{{- end}}
+VambasMembers.VambasRegister VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}, {{.Indexed}}, {{.Getter}}
+{{- if .Indexed}}
+VambasGroup{{.PublicName}}.VambasAdd {{.Index}}, VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}, {{.Before}}
+{{- end}}
+{{- range .Properties}}
+{{.ControlInitializer (printf "VambasControl%s" $control.Name) $control.Local}}
+{{- end}}
+{{- if .Local}}
+{{- if .Extent}}
+VambasControl{{.Name}}.VambasResize
+{{- end}}
+Set VambasPropertyBag = New VB.PropertyBag
+{{- range .Persisted}}
+VambasPropertyBag.VambasAdd {{.Member}}, {{.Value}}
+{{- end}}
+VambasControl{{.Name}}.VambasReadProperties VambasPropertyBag
+{{- end}}
+{{- end}}
+End Sub
+Private Sub VambasFormHooks_ClearControls()
+Set VambasMembers = Nothing
+{{- range .Controls}}
+Set VambasControl{{.Name}} = Nothing
+{{- end}}
+{{- range .ControlArrays}}
+If Not (VambasGroup{{.Name}} Is Nothing) Then VambasGroup{{.Name}}.VambasClear
+{{- end}}
+Set VambasNative = Nothing
+End Sub
+Private Function VambasFormHooks_ChangeElement(ByVal element As Object, ByVal loading As Boolean) As Boolean
+{{- if .ControlArrays}}
+Dim group As VB.VambasControlGroup
+{{- end}}
+{{- range .ControlArrays}}
+Set group = VambasGroup{{.Name}}
+If group.ChangeElement(element, loading, Me, VambasMembers) Then
+VambasFormHooks_ChangeElement = True
+Exit Function
+End If
+{{- end}}
+{{- range .Controls}}
+{{- if and .Local .HasArrays (not .Indexed)}}
+If Not (VambasControl{{.Name}} Is Nothing) Then VambasFormHooks_ChangeElement = VambasControl{{.Name}}.VambasChangeElement(element, loading)
+If VambasFormHooks_ChangeElement Then Exit Function
+{{- end}}
+{{- end}}
+End Function
+Public Property Get Controls() As VB.ControlsCollection
+VambasLoad
+Set Controls = VambasMembers
+End Property
+{{- if .ImplicitDefault}}
+' form(0) and form!Name select a control. Without an index VB6 raises 450.
+Public Property Get VambasDefault(Optional ByVal index As Variant) As Object
+Attribute VambasDefault.VB_UserMemId = 0
+If VBA.IsMissing(index) Then VBA.Err.Raise 450
+Set VambasDefault = Controls.Item(index)
+End Property
+{{- end}}
+Public Property Get ActiveControl() As Object
+VambasLoad
+Set ActiveControl = VambasSite.NativeForm.VambasActiveControl()
+End Property
+{{- if .ImplicitCount}}
+Public Property Get Count() As Integer
+Count = Controls.Count
+End Property
+{{- end}}
+Private Property Get Form_Count() As Integer
+Form_Count = Controls.Count
+End Property
+Private Property Get Form_Controls() As VB.ControlsCollection
+Set Form_Controls = Controls
+End Property
+Private Sub VambasNative_CloseRequested()
+VambasNativeClose
+End Sub
+Private Sub VambasNative_Activate()
+VambasNativeActivate
+End Sub
+Private Sub VambasNative_Deactivate()
+VambasNativeDeactivate
+End Sub
+Private Sub VambasNative_Resize()
+Dim source As VB.NativeForm, formView As VB.Form, eventSource As Variant
+Set source = VambasNative
+{{- if .Resize}}
+{{.EventPrefix}}Resize
+If Not (VambasNative Is source) Then Exit Sub
+{{- end}}
+RaiseEvent Resize
+If Not (VambasNative Is source) Then Exit Sub
+Set formView = Me
+Set eventSource = formView
+source.VambasRaiseResize eventSource
+{{- if .MDI}}
+If VambasNative Is source Then
+ Dim frameView As VB.MDIForm
+ Set frameView = Me
+ Set eventSource = frameView
+ source.VambasRaiseResize eventSource
+End If
+{{- end}}
+End Sub
+{{- range .Forwards}}
+Private Sub VambasNative_{{.Name}}({{.Parameters}})
+{{$.EventPrefix}}{{.Name}}{{.Arguments}}
+End Sub
+{{- end}}
+Private Sub VambasNative_VambasOLETarget(ByVal handle As LongPtr, Current As VB.DataObject, Effect As Long, Button As Integer, Shift As Integer, X As Single, Y As Single, State As Integer, ByVal Dropped As Boolean)
+{{- if or .OLEDragOver .OLEDragDrop}}
+If Current Is Nothing Then
+    Set Current = New VB.DataObject
+    Current.VambasAdopt handle
+End If
+Dim Data As VB.DataObject
+Set Data = Current
+If Dropped Then
+{{- if .OLEDragDrop}}
+    {{.EventPrefix}}OLEDragDrop Data, Effect, Button, Shift, X, Y
+{{- else}}
+    Effect = VBRUN.vbDropEffectNone
+{{- end}}
+{{- if .OLEDragOver}}
+Else
+    {{.EventPrefix}}OLEDragOver Data, Effect, Button, Shift, X, Y, State
+{{- end}}
+End If
+{{- else}}
+Effect = VBRUN.vbDropEffectNone
+{{- end}}
+End Sub
+Private Sub VambasFormHooks_FireLoad()
+{{- if .Load}}
+{{.EventPrefix}}Load
+{{- end}}
+End Sub
+Private Sub VambasFormHooks_FireQueryUnload(cancel As Integer, ByVal mode As Integer)
+{{- if .QueryUnload}}
+{{.EventPrefix}}QueryUnload cancel, mode
+{{- end}}
+End Sub
+Private Sub VambasFormHooks_FireUnload(cancel As Integer)
+{{- if .Unload}}
+{{.EventPrefix}}Unload cancel
+{{- end}}
+End Sub
+
+Public Sub VambasLoad()
+VambasSite.LoadForm Me
+End Sub
+Public Function VambasUnload(Optional ByVal mode As Integer = 1) As Boolean
+VambasUnload = VambasSite.UnloadForm(Me, mode)
+End Function
+' Called by the native runtime when the window's close decoration is used.
+Public Sub VambasNativeClose()
+If Not VambasUnload(0) Then VambasSite.ShowNative
+End Sub
+
+Private Property Get VambasFormHooks_FormSite() As VB.VambasFormSite
+Set VambasFormHooks_FormSite = VambasSite
+End Property
+
+Public Sub Show(Optional ByVal modal As Integer = 0, Optional ByVal OwnerForm As VB.Form = Nothing)
+VambasSite.ShowForm Me, modal, OwnerForm
+End Sub
+Public Sub Hide()
+VambasSite.HideForm
+End Sub
+Public Property Get Enabled() As Boolean
+VambasLoad
+Enabled = VambasSite.NativeForm.Enabled
+End Property
+Public Property Let Enabled(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.Enabled = value
+End Property
+Public Property Get Visible() As Boolean
+Visible = VambasSite.Visible
+End Property
+Public Property Let Visible(ByVal value As Boolean)
+If value Then
+ Show
+Else
+ Hide
+End If
+End Property
+{{- if .Run}}
+' Runtime extension, omitted when the form declares its own Run.
+Public Sub Run()
+VambasSite.RunForm Me
+End Sub
+{{- end}}
+{{- if .PumpEvents}}
+' Runtime extension, omitted when the form declares its own PumpEvents.
+Public Sub PumpEvents()
+VambasSite.PumpEvents
+End Sub
+{{- end}}
+{{- if .Initialize}}
+Private Sub Class_Initialize()
+{{.EventPrefix}}Initialize
+End Sub
+{{- end}}
+Private Sub Class_Terminate()
+{{- if .Terminate}}
+{{.EventPrefix}}Terminate
+{{- end}}
+End Sub
+
+Public Property Get Caption() As String
+VambasLoad
+Caption = VambasSite.NativeForm.Caption
+End Property
+Public Property Let Caption(ByVal value As String)
+VambasLoad
+VambasSite.NativeForm.Caption = value
+End Property
+Public Property Get Left() As Single
+VambasLoad
+Left = VambasSite.NativeForm.Left
+End Property
+Public Property Let Left(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.Left = value
+End Property
+Public Property Get Top() As Single
+VambasLoad
+Top = VambasSite.NativeForm.Top
+End Property
+Public Property Let Top(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.Top = value
+End Property
+Public Property Get Width() As Single
+VambasLoad
+Width = VambasSite.NativeForm.Width
+End Property
+Public Property Let Width(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.Width = value
+End Property
+Public Property Get Height() As Single
+VambasLoad
+Height = VambasSite.NativeForm.Height
+End Property
+Public Property Let Height(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.Height = value
+End Property
+Public Property Get ClientWidth() As Long
+VambasLoad
+ClientWidth = VambasSite.NativeForm.ClientWidth
+End Property
+Public Property Let ClientWidth(ByVal value As Long)
+VambasLoad
+VambasSite.NativeForm.ClientWidth = value
+End Property
+Public Property Get ClientHeight() As Long
+VambasLoad
+ClientHeight = VambasSite.NativeForm.ClientHeight
+End Property
+Public Property Let ClientHeight(ByVal value As Long)
+VambasLoad
+VambasSite.NativeForm.ClientHeight = value
+End Property
+Public Property Get WindowState() As Integer
+VambasLoad
+WindowState = VambasSite.NativeForm.WindowState
+End Property
+Public Property Let WindowState(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.WindowState = value
+End Property
+Public Property Get OLEDropMode() As Integer
+VambasLoad
+OLEDropMode = VambasSite.NativeForm.OLEDropMode
+End Property
+Public Property Let OLEDropMode(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.OLEDropMode = value
+End Property
+
+Implements VB.Form
+{{- if .MDI}}
+Implements VB.MDIForm
+Private Property Get MDIForm_hWnd() As LongPtr
+MDIForm_hWnd = hWnd
+End Property
+Private Property Get MDIForm_Caption() As String
+MDIForm_Caption = Caption
+End Property
+Private Property Let MDIForm_Caption(ByVal Value As String)
+Caption = Value
+End Property
+Private Sub MDIForm_Move(ByVal Left As Single, Optional ByVal Top As Variant, Optional ByVal Width As Variant, Optional ByVal Height As Variant)
+Move Left, Top, Width, Height
+End Sub
+Private Sub MDIForm_Show()
+Show
+End Sub
+Private Sub MDIForm_Hide()
+Hide
+End Sub
+{{- end}}
+Private Property Get Form_Name() As String
+Form_Name = Name
+End Property
+Private Property Get Form_WindowState() As Integer
+Form_WindowState = WindowState
+End Property
+Private Property Let Form_WindowState(ByVal value As Integer)
+WindowState = value
+End Property
+Private Property Get Form_OLEDropMode() As Integer
+Form_OLEDropMode = OLEDropMode
+End Property
+Private Property Let Form_OLEDropMode(ByVal value As Integer)
+OLEDropMode = value
+End Property
+Private Property Get Form_Caption() As String
+Form_Caption = Caption
+End Property
+Private Property Let Form_Caption(ByVal value As String)
+Caption = value
+End Property
+Private Property Get Form_Enabled() As Boolean
+Form_Enabled = Enabled
+End Property
+Private Property Let Form_Enabled(ByVal value As Boolean)
+Enabled = value
+End Property
+Private Property Get Form_Visible() As Boolean
+Form_Visible = Visible
+End Property
+Private Property Let Form_Visible(ByVal value As Boolean)
+Visible = value
+End Property
+Private Property Get Form_Left() As Long
+Form_Left = Left
+End Property
+Private Property Let Form_Left(ByVal value As Long)
+Left = value
+End Property
+Private Property Get Form_Top() As Long
+Form_Top = Top
+End Property
+Private Property Let Form_Top(ByVal value As Long)
+Top = value
+End Property
+Private Property Get Form_Width() As Long
+Form_Width = Width
+End Property
+Private Property Let Form_Width(ByVal value As Long)
+Width = value
+End Property
+Private Property Get Form_Height() As Long
+Form_Height = Height
+End Property
+Private Property Let Form_Height(ByVal value As Long)
+Height = value
+End Property
+Private Sub Form_Move(ByVal Left As Single, Optional ByVal Top As Variant, Optional ByVal Width As Variant, Optional ByVal Height As Variant)
+Move Left, Top, Width, Height
+End Sub
+Private Property Get Form_ClientWidth() As Long
+Form_ClientWidth = ClientWidth
+End Property
+Private Property Let Form_ClientWidth(ByVal value As Long)
+ClientWidth = value
+End Property
+Private Property Get Form_ClientHeight() As Long
+Form_ClientHeight = ClientHeight
+End Property
+Private Property Let Form_ClientHeight(ByVal value As Long)
+ClientHeight = value
+End Property
+Private Property Get Form_hWnd() As LongPtr
+Form_hWnd = hWnd
+End Property
+Private Property Get Form_hDC() As LongPtr
+Form_hDC = hDC
+End Property
+Private Property Get Form_ScaleMode() As Integer
+Form_ScaleMode = ScaleMode
+End Property
+Private Property Let Form_ScaleMode(ByVal value As Integer)
+ScaleMode = value
+End Property
+Private Function Form_ScaleY(ByVal Height As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+Form_ScaleY = ScaleY(Height, FromScale, ToScale)
+End Function
+Private Function Form_ScaleX(ByVal Width As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+Form_ScaleX = ScaleX(Width, FromScale, ToScale)
+End Function
+Private Property Get Form_BackColor() As Long
+Form_BackColor = BackColor
+End Property
+Private Property Let Form_BackColor(ByVal value As Long)
+BackColor = value
+End Property
+Private Property Get Form_ScaleWidth() As Single
+Form_ScaleWidth = ScaleWidth
+End Property
+Private Property Let Form_ScaleWidth(ByVal value As Single)
+ScaleWidth = value
+End Property
+Private Property Get Form_ScaleHeight() As Single
+Form_ScaleHeight = ScaleHeight
+End Property
+Private Property Let Form_ScaleHeight(ByVal value As Single)
+ScaleHeight = value
+End Property
+Private Property Get Form_FontName() As String
+Form_FontName = FontName
+End Property
+Private Property Let Form_FontName(ByVal value As String)
+FontName = value
+End Property
+Private Property Get Form_FontSize() As Single
+Form_FontSize = FontSize
+End Property
+Private Property Let Form_FontSize(ByVal value As Single)
+FontSize = value
+End Property
+Private Property Get Form_FontBold() As Boolean
+Form_FontBold = FontBold
+End Property
+Private Property Let Form_FontBold(ByVal value As Boolean)
+FontBold = value
+End Property
+Private Property Get Form_FontItalic() As Boolean
+Form_FontItalic = FontItalic
+End Property
+Private Property Let Form_FontItalic(ByVal value As Boolean)
+FontItalic = value
+End Property
+Private Property Get Form_FontUnderline() As Boolean
+Form_FontUnderline = FontUnderline
+End Property
+Private Property Let Form_FontUnderline(ByVal value As Boolean)
+FontUnderline = value
+End Property
+Private Property Get Form_FontStrikethru() As Boolean
+Form_FontStrikethru = FontStrikethru
+End Property
+Private Property Let Form_FontStrikethru(ByVal value As Boolean)
+FontStrikethru = value
+End Property
+Private Property Get Form_FontTransparent() As Boolean
+Form_FontTransparent = FontTransparent
+End Property
+Private Property Let Form_FontTransparent(ByVal value As Boolean)
+FontTransparent = value
+End Property
+Private Property Get Form_Font() As VB.StdFont
+Set Form_Font = Font
+End Property
+Private Property Set Form_Font(ByVal value As Object)
+Set Font = value
+End Property
+Private Sub Form_PaintPicture(ByVal Picture As Object, ByVal X1 As Single, ByVal Y1 As Single, Optional ByVal Width1 As Variant, Optional ByVal Height1 As Variant, Optional ByVal X2 As Variant, Optional ByVal Y2 As Variant, Optional ByVal Width2 As Variant, Optional ByVal Height2 As Variant, Optional ByVal Opcode As Variant)
+PaintPicture Picture, X1, Y1, Width1, Height1, X2, Y2, Width2, Height2, Opcode
+End Sub
+Private Function Form_TextWidth(ByVal Str As String) As Single
+Form_TextWidth = TextWidth(Str)
+End Function
+Private Function Form_TextHeight(ByVal Str As String) As Single
+Form_TextHeight = TextHeight(Str)
+End Function
+Private Sub Form_Print()
+VambasPrint 4, Empty
+End Sub
+Private Sub Form_VambasPrint(ByVal kind As Integer, ByVal value As Variant)
+VambasPrint kind, value
+End Sub
+Private Property Get Form_CurrentX() As Single
+Form_CurrentX = CurrentX
+End Property
+Private Property Let Form_CurrentX(ByVal value As Single)
+CurrentX = value
+End Property
+Private Property Get Form_CurrentY() As Single
+Form_CurrentY = CurrentY
+End Property
+Private Property Let Form_CurrentY(ByVal value As Single)
+CurrentY = value
+End Property
+Private Property Get Form_DrawWidth() As Integer
+Form_DrawWidth = DrawWidth
+End Property
+Private Property Let Form_DrawWidth(ByVal value As Integer)
+DrawWidth = value
+End Property
+Private Property Get Form_DrawStyle() As Integer
+Form_DrawStyle = DrawStyle
+End Property
+Private Property Let Form_DrawStyle(ByVal value As Integer)
+DrawStyle = value
+End Property
+Private Property Get Form_DrawMode() As Integer
+Form_DrawMode = DrawMode
+End Property
+Private Property Let Form_DrawMode(ByVal value As Integer)
+DrawMode = value
+End Property
+Private Property Get Form_FillStyle() As Integer
+Form_FillStyle = FillStyle
+End Property
+Private Property Let Form_FillStyle(ByVal value As Integer)
+FillStyle = value
+End Property
+Private Property Get Form_FillColor() As Long
+Form_FillColor = FillColor
+End Property
+Private Property Let Form_FillColor(ByVal value As Long)
+FillColor = value
+End Property
+Private Property Get Form_ForeColor() As Long
+Form_ForeColor = ForeColor
+End Property
+Private Property Let Form_ForeColor(ByVal value As Long)
+ForeColor = value
+End Property
+Private Property Get Form_ScaleLeft() As Single
+Form_ScaleLeft = ScaleLeft
+End Property
+Private Property Let Form_ScaleLeft(ByVal value As Single)
+ScaleLeft = value
+End Property
+Private Property Get Form_ScaleTop() As Single
+Form_ScaleTop = ScaleTop
+End Property
+Private Property Let Form_ScaleTop(ByVal value As Single)
+ScaleTop = value
+End Property
+Private Function Form_Point(ByVal X As Single, ByVal Y As Single) As Long
+VambasLoad
+Form_Point = VambasSite.NativeForm.Point(X, Y)
+End Function
+Private Sub Form_Cls()
+Cls
+End Sub
+Private Sub Form_VambasDraw(ByVal method As Integer, ByVal flags As Integer, ByVal X1 As Single, ByVal Y1 As Single, ByVal X2 As Single, ByVal Y2 As Single, ByVal color As Long, ByVal startAngle As Single, ByVal endAngle As Single, ByVal aspect As Single)
+VambasDraw method, flags, X1, Y1, X2, Y2, color, startAngle, endAngle, aspect
+End Sub
+Private Property Get Form_AutoRedraw() As Boolean
+Form_AutoRedraw = AutoRedraw
+End Property
+Private Property Let Form_AutoRedraw(ByVal value As Boolean)
+AutoRedraw = value
+End Property
+Private Property Get Form_Appearance() As Integer
+Form_Appearance = Appearance
+End Property
+Private Property Get Form_HasDC() As Boolean
+Form_HasDC = HasDC
+End Property
+Private Property Get Form_BorderStyle() As Integer
+Form_BorderStyle = BorderStyle
+End Property
+Private Property Let Form_BorderStyle(ByVal value As Integer)
+BorderStyle = value
+End Property
+Private Property Get Form_Image() As VB.StdPicture
+Set Form_Image = Image
+End Property
+Private Property Get Form_Picture() As VB.StdPicture
+Set Form_Picture = Picture
+End Property
+Private Property Set Form_Picture(ByVal value As VB.StdPicture)
+Set Picture = value
+End Property
+Private Property Let Form_Picture(ByVal value As VB.StdPicture)
+Set Picture = value
+End Property
+Private Property Get Form_Icon() As VB.StdPicture
+Set Form_Icon = Icon
+End Property
+Private Property Set Form_Icon(ByVal value As VB.StdPicture)
+Set Icon = value
+End Property
+Private Property Let Form_Icon(ByVal value As VB.StdPicture)
+Set Icon = value
+End Property
+Private Property Get Form_MousePointer() As Integer
+Form_MousePointer = MousePointer
+End Property
+Private Property Let Form_MousePointer(ByVal value As Integer)
+MousePointer = value
+End Property
+Private Property Get Form_MouseIcon() As Object
+Set Form_MouseIcon = MouseIcon
+End Property
+Private Property Set Form_MouseIcon(ByVal value As Object)
+Set MouseIcon = value
+End Property
+Private Property Let Form_MouseIcon(ByVal value As Object)
+Set MouseIcon = value
+End Property
+Private Sub Form_Show(Optional ByVal modal As Integer = 0, Optional ByVal OwnerForm As VB.Form = Nothing)
+Show modal, OwnerForm
+End Sub
+Private Sub Form_Hide()
+Hide
+End Sub
+Private Sub Form_Refresh()
+Refresh
+End Sub
+Private Sub Form_VambasLoad()
+VambasLoad
+End Sub
+Private Function Form_VambasUnload(Optional ByVal mode As Integer = 1) As Boolean
+Form_VambasUnload = VambasUnload(mode)
+End Function
+
+Public Property Get Name() As String
+Name = {{.Name}}
+End Property
+Public Sub Refresh()
+VambasLoad
+VambasSite.NativeForm.Refresh
+End Sub
+Public Sub VambasNativeActivate()
+{{- if .Activate}}
+{{.EventPrefix}}Activate
+{{- end}}
+End Sub
+Public Sub VambasNativeDeactivate()
+{{- if .Deactivate}}
+{{.EventPrefix}}Deactivate
+{{- end}}
+End Sub
+Public Property Get hWnd() As LongPtr
+VambasLoad
+hWnd = VambasSite.NativeForm.hWnd
+End Property
+Public Property Get hDC() As LongPtr
+VambasLoad
+hDC = VambasSite.NativeForm.hDC
+End Property
+Public Property Get ScaleMode() As Integer
+VambasLoad
+ScaleMode = VambasSite.NativeForm.ScaleMode
+End Property
+Public Property Let ScaleMode(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.ScaleMode = value
+End Property
+Public Function ScaleY(ByVal Height As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+VambasLoad
+ScaleY = VambasSite.NativeForm.ScaleY(Height, FromScale, ToScale)
+End Function
+Public Function ScaleX(ByVal Width As Single, Optional ByVal FromScale As Variant, Optional ByVal ToScale As Variant) As Single
+VambasLoad
+ScaleX = VambasSite.NativeForm.ScaleX(Width, FromScale, ToScale)
+End Function
+Public Property Get BackColor() As Long
+VambasLoad
+BackColor = VambasSite.NativeForm.BackColor
+End Property
+Public Property Let BackColor(ByVal value As Long)
+VambasLoad
+VambasSite.NativeForm.BackColor = value
+End Property
+Public Sub Move(ByVal Left As Single, Optional ByVal Top As Variant, Optional ByVal Width As Variant, Optional ByVal Height As Variant)
+VambasLoad
+VambasSite.NativeForm.Move Left, Top, Width, Height
+End Sub
+Public Property Get ScaleWidth() As Single
+VambasLoad
+ScaleWidth = VambasSite.NativeForm.ScaleWidth
+End Property
+Public Property Let ScaleWidth(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.ScaleWidth = value
+End Property
+Public Property Get ScaleHeight() As Single
+VambasLoad
+ScaleHeight = VambasSite.NativeForm.ScaleHeight
+End Property
+Public Property Let ScaleHeight(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.ScaleHeight = value
+End Property
+Public Property Get FontName() As String
+VambasLoad
+FontName = VambasSite.NativeForm.FontName
+End Property
+Public Property Let FontName(ByVal value As String)
+VambasLoad
+VambasSite.NativeForm.FontName = value
+End Property
+Public Property Get FontSize() As Single
+VambasLoad
+FontSize = VambasSite.NativeForm.FontSize
+End Property
+Public Property Let FontSize(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.FontSize = value
+End Property
+Public Property Get FontBold() As Boolean
+VambasLoad
+FontBold = VambasSite.NativeForm.FontBold
+End Property
+Public Property Let FontBold(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.FontBold = value
+End Property
+Public Property Get FontItalic() As Boolean
+VambasLoad
+FontItalic = VambasSite.NativeForm.FontItalic
+End Property
+Public Property Let FontItalic(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.FontItalic = value
+End Property
+Public Property Get FontUnderline() As Boolean
+VambasLoad
+FontUnderline = VambasSite.NativeForm.FontUnderline
+End Property
+Public Property Let FontUnderline(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.FontUnderline = value
+End Property
+Public Property Get FontStrikethru() As Boolean
+VambasLoad
+FontStrikethru = VambasSite.NativeForm.FontStrikethru
+End Property
+Public Property Let FontStrikethru(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.FontStrikethru = value
+End Property
+Public Property Get FontTransparent() As Boolean
+VambasLoad
+FontTransparent = VambasSite.NativeForm.FontTransparent
+End Property
+Public Property Let FontTransparent(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.FontTransparent = value
+End Property
+Public Property Get Font() As VB.StdFont
+VambasLoad
+Set Font = VambasSite.NativeForm.Font
+End Property
+Public Property Set Font(ByVal value As Object)
+VambasLoad
+Set VambasSite.NativeForm.Font = value
+End Property
+Public Sub PaintPicture(ByVal Picture As Object, ByVal X1 As Single, ByVal Y1 As Single, Optional ByVal Width1 As Variant, Optional ByVal Height1 As Variant, Optional ByVal X2 As Variant, Optional ByVal Y2 As Variant, Optional ByVal Width2 As Variant, Optional ByVal Height2 As Variant, Optional ByVal Opcode As Variant)
+VambasLoad
+VambasSite.NativeForm.PaintPicture Picture, X1, Y1, Width1, Height1, X2, Y2, Width2, Height2, Opcode
+End Sub
+Public Function TextWidth(ByVal Str As String) As Single
+VambasLoad
+TextWidth = VambasSite.NativeForm.TextWidth(Str)
+End Function
+Public Function TextHeight(ByVal Str As String) As Single
+VambasLoad
+TextHeight = VambasSite.NativeForm.TextHeight(Str)
+End Function
+Public Sub [Print]()
+VambasPrint 4, Empty
+End Sub
+Public Sub VambasPrint(ByVal kind As Integer, ByVal value As Variant)
+VambasLoad
+VambasSite.NativeForm.VambasPrint kind, value
+End Sub
+Public Property Get CurrentX() As Single
+VambasLoad
+CurrentX = VambasSite.NativeForm.CurrentX
+End Property
+Public Property Let CurrentX(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.CurrentX = value
+End Property
+Public Property Get CurrentY() As Single
+VambasLoad
+CurrentY = VambasSite.NativeForm.CurrentY
+End Property
+Public Property Let CurrentY(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.CurrentY = value
+End Property
+Public Property Get DrawWidth() As Integer
+VambasLoad
+DrawWidth = VambasSite.NativeForm.DrawWidth
+End Property
+Public Property Let DrawWidth(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.DrawWidth = value
+End Property
+Public Property Get DrawStyle() As Integer
+VambasLoad
+DrawStyle = VambasSite.NativeForm.DrawStyle
+End Property
+Public Property Let DrawStyle(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.DrawStyle = value
+End Property
+Public Property Get DrawMode() As Integer
+VambasLoad
+DrawMode = VambasSite.NativeForm.DrawMode
+End Property
+Public Property Let DrawMode(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.DrawMode = value
+End Property
+Public Property Get FillStyle() As Integer
+VambasLoad
+FillStyle = VambasSite.NativeForm.FillStyle
+End Property
+Public Property Let FillStyle(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.FillStyle = value
+End Property
+Public Property Get FillColor() As Long
+VambasLoad
+FillColor = VambasSite.NativeForm.FillColor
+End Property
+Public Property Let FillColor(ByVal value As Long)
+VambasLoad
+VambasSite.NativeForm.FillColor = value
+End Property
+Public Property Get ForeColor() As Long
+VambasLoad
+ForeColor = VambasSite.NativeForm.ForeColor
+End Property
+Public Property Let ForeColor(ByVal value As Long)
+VambasLoad
+VambasSite.NativeForm.ForeColor = value
+End Property
+Public Property Get ScaleLeft() As Single
+VambasLoad
+ScaleLeft = VambasSite.NativeForm.ScaleLeft
+End Property
+Public Property Let ScaleLeft(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.ScaleLeft = value
+End Property
+Public Property Get ScaleTop() As Single
+VambasLoad
+ScaleTop = VambasSite.NativeForm.ScaleTop
+End Property
+Public Property Let ScaleTop(ByVal value As Single)
+VambasLoad
+VambasSite.NativeForm.ScaleTop = value
+End Property
+{{- if .ImplicitPoint}}
+Public Function Point(ByVal X As Single, ByVal Y As Single) As Long
+VambasLoad
+Point = VambasSite.NativeForm.Point(X, Y)
+End Function
+{{- end}}
+Public Sub Cls()
+VambasLoad
+VambasSite.NativeForm.Cls
+End Sub
+Public Sub VambasDraw(ByVal method As Integer, ByVal flags As Integer, ByVal X1 As Single, ByVal Y1 As Single, ByVal X2 As Single, ByVal Y2 As Single, ByVal color As Long, ByVal startAngle As Single, ByVal endAngle As Single, ByVal aspect As Single)
+VambasLoad
+VambasSite.NativeForm.VambasDraw method, flags, X1, Y1, X2, Y2, color, startAngle, endAngle, aspect
+End Sub
+Public Property Get AutoRedraw() As Boolean
+VambasLoad
+AutoRedraw = VambasSite.NativeForm.AutoRedraw
+End Property
+Public Property Let AutoRedraw(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.AutoRedraw = value
+End Property
+Public Property Get Appearance() As Integer
+VambasLoad
+Appearance = VambasSite.NativeForm.Appearance
+End Property
+Public Property Get ShowInTaskbar() As Boolean
+VambasLoad
+ShowInTaskbar = VambasSite.NativeForm.ShowInTaskbar
+End Property
+Public Property Let ShowInTaskbar(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.ShowInTaskbar = value
+End Property
+Private Property Get Form_ShowInTaskbar() As Boolean
+Form_ShowInTaskbar = ShowInTaskbar
+End Property
+Private Property Let Form_ShowInTaskbar(ByVal value As Boolean)
+ShowInTaskbar = value
+End Property
+Public Property Get Moveable() As Boolean
+VambasLoad
+Moveable = VambasSite.NativeForm.Moveable
+End Property
+Public Property Let Moveable(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.Moveable = value
+End Property
+Private Property Get Form_Moveable() As Boolean
+Form_Moveable = Moveable
+End Property
+Private Property Let Form_Moveable(ByVal value As Boolean)
+Moveable = value
+End Property
+Public Property Get ControlBox() As Boolean
+VambasLoad
+ControlBox = VambasSite.NativeForm.ControlBox
+End Property
+Public Property Let ControlBox(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.ControlBox = value
+End Property
+Private Property Get Form_ControlBox() As Boolean
+Form_ControlBox = ControlBox
+End Property
+Private Property Let Form_ControlBox(ByVal value As Boolean)
+ControlBox = value
+End Property
+Public Property Get ClipControls() As Boolean
+VambasLoad
+ClipControls = VambasSite.NativeForm.ClipControls
+End Property
+Public Property Let ClipControls(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.ClipControls = value
+End Property
+Private Property Get Form_ClipControls() As Boolean
+Form_ClipControls = ClipControls
+End Property
+Private Property Let Form_ClipControls(ByVal value As Boolean)
+ClipControls = value
+End Property
+Public Property Get NegotiateMenus() As Boolean
+VambasLoad
+NegotiateMenus = VambasSite.NativeForm.NegotiateMenus
+End Property
+Public Property Let NegotiateMenus(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.NegotiateMenus = value
+End Property
+Private Property Get Form_NegotiateMenus() As Boolean
+Form_NegotiateMenus = NegotiateMenus
+End Property
+Private Property Let Form_NegotiateMenus(ByVal value As Boolean)
+NegotiateMenus = value
+End Property
+Public Property Get HasDC() As Boolean
+VambasLoad
+HasDC = VambasSite.NativeForm.HasDC
+End Property
+Public Property Get BorderStyle() As Integer
+VambasLoad
+BorderStyle = VambasSite.NativeForm.BorderStyle
+End Property
+Public Property Let BorderStyle(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.BorderStyle = value
+End Property
+Public Property Get Image() As VB.StdPicture
+VambasLoad
+Set Image = VambasSite.NativeForm.Image
+End Property
+Public Property Get Picture() As VB.StdPicture
+VambasLoad
+Set Picture = VambasSite.NativeForm.Picture
+End Property
+Public Property Set Picture(ByVal value As VB.StdPicture)
+VambasLoad
+Set VambasSite.NativeForm.Picture = value
+End Property
+Public Property Let Picture(ByVal value As VB.StdPicture)
+Set Picture = value
+End Property
+Public Property Get Icon() As VB.StdPicture
+VambasLoad
+Set Icon = VambasSite.NativeForm.Icon
+End Property
+Public Property Set Icon(ByVal value As VB.StdPicture)
+VambasLoad
+Set VambasSite.NativeForm.Icon = value
+End Property
+Public Property Let Icon(ByVal value As VB.StdPicture)
+Set Icon = value
+End Property
+Public Property Get MousePointer() As Integer
+VambasLoad
+MousePointer = VambasSite.NativeForm.MousePointer
+End Property
+Public Property Let MousePointer(ByVal value As Integer)
+VambasLoad
+VambasSite.NativeForm.MousePointer = value
+End Property
+Public Property Get MouseIcon() As Object
+VambasLoad
+Set MouseIcon = VambasSite.NativeForm.MouseIcon
+End Property
+Public Property Set MouseIcon(ByVal value As Object)
+VambasLoad
+Set VambasSite.NativeForm.MouseIcon = value
+End Property
+Public Property Let MouseIcon(ByVal value As Object)
+Set MouseIcon = value
+End Property
+Public Property Get KeyPreview() As Boolean
+VambasLoad
+KeyPreview = VambasSite.NativeForm.KeyPreview
+End Property
+Public Property Let KeyPreview(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.KeyPreview = value
+End Property
+Public Property Get MinButton() As Boolean
+VambasLoad
+MinButton = VambasSite.NativeForm.MinButton
+End Property
+Public Property Let MinButton(ByVal value As Boolean)
+VambasLoad
+VambasSite.NativeForm.MinButton = value
+End Property

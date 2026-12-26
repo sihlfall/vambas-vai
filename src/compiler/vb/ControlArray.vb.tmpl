@@ -1,0 +1,247 @@
+{{- /*
+The group class of a control array (text/template, see forms.go). Type is the
+element's class. Reference is the class of the object that VB6 returns for an
+index: the extender of a UserControl, otherwise the control itself. One
+reference per index stays the same while Load and Unload add and remove its
+control. A missing one raises 340 when it is used.
+*/ -}}
+Option Explicit
+Implements VB.VambasControlGroup
+Private Members As New VBA.Collection ' References to loaded elements, in index order.
+Private Missing As New VBA.Collection ' References to elements that are not loaded.
+Private Added As New VBA.Collection ' Controls created by Load, in that order.
+Private Forwarders As New VBA.Collection ' Their event connections.
+Private DesignerIndex As Integer
+
+Friend Sub VambasAdd(ByVal Index As Integer, ByVal Value As {{.Reference}}, ByVal BeforeIndex As Integer)
+    If BeforeIndex < 0 Then
+        Members.Add Value, VBA.CStr(Index)
+    Else
+        Members.Add Value, VBA.CStr(Index), VBA.CStr(BeforeIndex)
+    End If
+    DesignerIndex = Index
+End Sub
+
+Friend Sub VambasClear()
+    Set Forwarders = Nothing
+    Do While Added.Count > 0
+        Added.Remove 1
+    Loop
+    Set Members = Nothing
+    Set Missing = Nothing
+End Sub
+
+Private Function Find(ByVal references As VBA.Collection, ByVal Index As Integer) As Object
+    On Error GoTo absent
+    Set Find = references(VBA.CStr(Index))
+    Exit Function
+absent:
+    If VBA.Err.Number <> 5 Then VBA.Err.Raise VBA.Err.Number, VBA.Err.Source, VBA.Err.Description, VBA.Err.HelpFile, VBA.Err.HelpContext
+End Function
+
+Private Sub RaiseMissing(ByVal Index As Integer)
+    VBA.Err.Raise 340, , "Control array element '" & VBA.CStr(Index) & "' doesn't exist"
+End Sub
+
+Public Property Get Item(ByVal Index As Integer) As {{if .Local}}Object{{else}}{{.Type}}{{end}}
+Attribute Item.VB_UserMemId = 0
+    If Index < 0 Then VBA.Err.Raise 341, , "Invalid control array index"
+    Dim found As Object
+    Set found = Find(Members, Index)
+    If found Is Nothing Then Set found = Find(Missing, Index)
+    If found Is Nothing Then
+        If Members.Count = 0 Then RaiseMissing Index
+        Dim reference As New {{.Reference}}
+        reference.VambasUseMissing Members(1), Index
+        Missing.Add reference, VBA.CStr(Index)
+        Set found = reference
+    End If
+    Set Item = found
+End Property
+' Late-bound assignment to an element, as in group(7) = 75. Checked code selects
+' the element through the getter and assigns its default property directly.
+Public Property Let Item(ByVal Index As Integer, ByVal Value As Variant)
+    Dim element As Object
+    Set element = Item(Index)
+    element = Value
+End Property
+{{- if .Local}}
+' Checked member access needs the extender of a loaded control.
+Friend Property Get VambasElement(ByVal Index As Integer) As {{.Reference}}
+    If Index < 0 Then VBA.Err.Raise 341, , "Invalid control array index"
+    Dim found As Object
+    Set found = Find(Members, Index)
+    If found Is Nothing Then RaiseMissing Index
+    Set VambasElement = found
+End Property
+{{- end}}
+
+Public Property Get Count() As Integer
+    Count = Members.Count
+End Property
+
+Public Property Get LBound() As Integer
+    If Members.Count > 0 Then LBound = IndexAt(1)
+End Property
+
+Public Property Get UBound() As Integer
+    If Members.Count > 0 Then UBound = IndexAt(Members.Count)
+End Property
+
+Private Function IndexAt(ByVal position As Long) As Integer
+    Dim reference As {{.Reference}}
+    Set reference = Members(position)
+    IndexAt = reference.VambasIndex
+End Function
+
+Public Property Get Walk() As IUnknown
+Attribute Walk.VB_UserMemId = -4
+    Set Walk = Members.[_NewEnum]
+End Property
+
+Private Function VambasControlGroup_ChangeElement(ByVal element As Object, ByVal loading As Boolean, ByVal owner As Object, ByVal controls As VB.ControlsCollection) As Boolean
+{{- if .HasArrays}}
+    Dim nested As VB.VBControlExtender, inner As {{.Type}}
+    For Each nested In Members
+        Set inner = nested.Object
+        VambasControlGroup_ChangeElement = inner.VambasChangeElement(element, loading)
+        If VambasControlGroup_ChangeElement Then Exit Function
+    Next
+{{- end}}
+    If Not (TypeOf element Is {{.Reference}}) Then Exit Function
+    Dim reference As {{.Reference}}, owned As Object, Index As Integer
+    Set reference = element
+    Index = reference.VambasIndex
+    If Index < 0 Then Exit Function
+    Set owned = Find(Members, Index)
+    If owned Is Nothing Then Set owned = Find(Missing, Index)
+    If Not (owned Is reference) Then Exit Function
+    If loading Then
+        LoadElement Index, owner, controls
+    Else
+        UnloadElement Index, controls
+    End If
+    VambasControlGroup_ChangeElement = True
+End Function
+
+Private Sub LoadElement(ByVal Index As Integer, ByVal owner As Object, ByVal controls As VB.ControlsCollection)
+    If Not (Find(Members, Index) Is Nothing) Then VBA.Err.Raise 360, , "Object already loaded"
+    Dim reference As {{.Reference}}, source As {{.Reference}}, forwarder As New VB.VambasEventForwarder
+    Dim key As String, position As Long
+    Dim number As Long, origin As String, description As String, help As String, context As Long
+    key = VBA.CStr(Index)
+    Set reference = Missing(key)
+    Set source = Members(1)
+{{- if .Local}}
+    If Not (reference.VambasSurface Is Nothing) Then VBA.Err.Raise 365, , "Unable to unload within this context"
+    Dim original As {{.Type}}, element As {{.Type}}
+    Dim bag As New VB.PropertyBag
+    Set original = source.Object
+    original.VambasWriteProperties bag
+    VB.VambasPrepareSite source.VambasNewSurface(), source.Name, Index, reference
+    On Error GoTo discard
+    Set element = New {{.Type}}
+    On Error GoTo 0
+    reference.VambasLoadFrom source, controls.VambasNextTabIndex()
+{{- else if .Menu}}
+    Dim element As {{.Type}}
+    Set element = reference
+{{- else}}
+    Dim element As {{.Type}}
+    Set element = reference
+    element.VambasLoadFrom source, controls.VambasNextTabIndex()
+{{- end}}
+    position = Members.Count
+    Do While position > 0
+        If IndexAt(position) < Index Then Exit Do
+        position = position - 1
+    Loop
+{{- if .Menu}}
+    If position = 0 Then
+        element.VambasLoadFrom source, Members(1), True
+    Else
+        element.VambasLoadFrom source, Members(position), False
+    End If
+{{- end}}
+    Missing.Remove key
+    If position = Members.Count Then
+        Members.Add reference, key
+    Else
+        Members.Add reference, key, position + 1
+    End If
+    Added.Add element, key
+    controls.VambasAppend reference
+    On Error GoTo failed
+    forwarder.Connect owner, {{if .Local}}DesignerElement(){{else}}Members(VBA.CStr(DesignerIndex)){{end}}, element, Index
+    Forwarders.Add forwarder, key
+{{- if .Local}}
+    If original.VambasHasExtent Then element.VambasResize
+    element.VambasReadProperties bag
+{{- end}}
+    Exit Sub
+{{- if .Local}}
+discard:
+    ' Initialize failed: the new surface has no control.
+    Dim abandoned As VB.PictureBox
+    number = VBA.Err.Number: origin = VBA.Err.Source: description = VBA.Err.Description: help = VBA.Err.HelpFile: context = VBA.Err.HelpContext
+    Set abandoned = reference.VambasSurface
+    If Not (abandoned Is Nothing) Then
+        reference.VambasRelease
+        abandoned.VambasRemoveSurface
+    End If
+    VBA.Err.Raise number, origin, description, help, context
+{{- end}}
+failed:
+    number = VBA.Err.Number: origin = VBA.Err.Source: description = VBA.Err.Description: help = VBA.Err.HelpFile: context = VBA.Err.HelpContext
+{{- if .Local}}
+    Set element = Nothing
+{{- end}}
+    RemoveElement Index, controls
+    VBA.Err.Raise number, origin, description, help, context
+End Sub
+{{- if .Local}}
+
+Private Function DesignerElement() As Object
+    Dim reference As VB.VBControlExtender
+    Set reference = Members(VBA.CStr(DesignerIndex))
+    Set DesignerElement = reference.Object
+End Function
+{{- end}}
+
+Private Sub UnloadElement(ByVal Index As Integer, ByVal controls As VB.ControlsCollection)
+    If Find(Members, Index) Is Nothing Then RaiseMissing Index
+    If Find(Added, Index) Is Nothing Then VBA.Err.Raise 362, , "Can't unload controls created at design time"
+{{- if .Container}}
+    Dim reference As {{.Reference}}
+    Set reference = Members(VBA.CStr(Index))
+    If reference.{{if .Local}}VambasSurface.{{end}}VambasHoldsControls() Then VBA.Err.Raise 365, , "Unable to unload within this context"
+{{- end}}
+    RemoveElement Index, controls
+End Sub
+
+Private Sub RemoveElement(ByVal Index As Integer, ByVal controls As VB.ControlsCollection)
+    Dim reference As {{.Reference}}, key As String
+    key = VBA.CStr(Index)
+    Set reference = Members(key)
+    Members.Remove key
+    Missing.Add reference, key
+    controls.VambasRemove reference
+    If Not (Find(Forwarders, Index) Is Nothing) Then Forwarders.Remove key
+{{- if .Local}}
+    ' Terminate runs here, while the control is still sited, unless the program
+    ' or a running event handler holds the control. Such a control loses its site.
+    Dim surface As VB.PictureBox, held As {{.Type}}
+    Set surface = reference.VambasSurface
+    Added.Remove key
+    If Not (reference.VambasSurface Is Nothing) Then
+        Set held = reference.Object
+        held.VambasDetach
+        Set held = Nothing
+        reference.VambasRelease
+    End If
+    surface.VambasRemoveSurface
+{{- else}}
+    Added.Remove key
+    reference.VambasUnload
+{{- end}}
+End Sub

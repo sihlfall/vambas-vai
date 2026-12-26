@@ -1,0 +1,2640 @@
+[
+  {
+    "locale": "en-US",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "en-US",
+    "field": "currency.negativeFormat",
+    "cldr": 1,
+    "windows": 0,
+    "effective": 0,
+    "build": "26300.10185",
+    "reason": "Use measured Windows defaults for the Windows-compatible named locale."
+  },
+  {
+    "locale": "en-US",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "en-US",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "en-GB",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "en-GB",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "en-GB",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "de-CH",
+    "field": "number.groupSeparator",
+    "cldr": "'",
+    "windows": "’",
+    "effective": "’",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "de-CH",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "de-CH",
+    "field": "currency.groupSeparator",
+    "cldr": "'",
+    "windows": "’",
+    "effective": "’",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "de-CH",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "de-CH",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "de-DE",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "de-DE",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "de-DE",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "number.groupSeparator",
+    "cldr": "'",
+    "windows": " ",
+    "effective": " ",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "currency.groupSeparator",
+    "cldr": "'",
+    "windows": " ",
+    "effective": " ",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "it-CH",
+    "field": "number.groupSeparator",
+    "cldr": "'",
+    "windows": "’",
+    "effective": "’",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "it-CH",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "it-CH",
+    "field": "currency.groupSeparator",
+    "cldr": "'",
+    "windows": "’",
+    "effective": "’",
+    "build": "26300.10185",
+    "reason": "Preserve the exact Windows grouping character; ASCII apostrophe and Unicode apostrophe/space are not interchangeable (P2)."
+  },
+  {
+    "locale": "it-CH",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "it-CH",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "CLDR does not define this Windows setting; use the measured NLS default."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.decimalSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.groupSeparator",
+    "cldr": null,
+    "windows": ",",
+    "effective": ",",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.grouping",
+    "cldr": null,
+    "windows": "3;0",
+    "effective": "3;0",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.negativeSign",
+    "cldr": null,
+    "windows": "-",
+    "effective": "-",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.negativeFormat",
+    "cldr": null,
+    "windows": 1,
+    "effective": 1,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.symbol",
+    "cldr": null,
+    "windows": "¤",
+    "effective": "¤",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.decimalSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.groupSeparator",
+    "cldr": null,
+    "windows": ",",
+    "effective": ",",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.grouping",
+    "cldr": null,
+    "windows": "3;0",
+    "effective": "3;0",
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.positiveFormat",
+    "cldr": null,
+    "windows": 0,
+    "effective": 0,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.negativeFormat",
+    "cldr": null,
+    "windows": 0,
+    "effective": 0,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.digits",
+    "cldr": null,
+    "windows": 2,
+    "effective": 2,
+    "build": "26300.10185",
+    "reason": "Windows invariant is independently measured; it has no CLDR-root mapping."
+  },
+  {
+    "locale": "invariant",
+    "field": "boolean.true",
+    "cldr": null,
+    "windows": null,
+    "effective": "True",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "invariant",
+    "field": "boolean.false",
+    "cldr": null,
+    "windows": null,
+    "effective": "False",
+    "build": "26300.10185",
+    "reason": "VBA uses flags 0: True/False, not localized OleAut32 VARIANT_LOCALBOOL text (P3/P6)."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.shortDate",
+    "cldr": "M/d/yy",
+    "windows": "M/d/yyyy",
+    "effective": "M/d/yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.timeFormat",
+    "cldr": "h:mm:ss tt",
+    "windows": "h:mm:ss tt",
+    "effective": "h:mm:ss tt",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.longDate",
+    "cldr": "dddd, d MMMM yyyy",
+    "windows": "dd MMMM yyyy",
+    "effective": "dd MMMM yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.am",
+    "cldr": "am",
+    "windows": "AM",
+    "effective": "AM",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.pm",
+    "cldr": "pm",
+    "windows": "PM",
+    "effective": "PM",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.abbreviatedMonths",
+    "cldr": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sept",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.abbreviatedGenitiveMonths",
+    "cldr": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sept",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.shortDate",
+    "cldr": "dd.MM.yy",
+    "windows": "dd.MM.yyyy",
+    "effective": "dd.MM.yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.abbreviatedMonths",
+    "cldr": [
+      "Jan.",
+      "Feb.",
+      "März",
+      "Apr.",
+      "Mai",
+      "Juni",
+      "Juli",
+      "Aug.",
+      "Sept.",
+      "Okt.",
+      "Nov.",
+      "Dez."
+    ],
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mär",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mär",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.abbreviatedDays",
+    "cldr": [
+      "Mo.",
+      "Di.",
+      "Mi.",
+      "Do.",
+      "Fr.",
+      "Sa.",
+      "So."
+    ],
+    "windows": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+    ],
+    "effective": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.shortDate",
+    "cldr": "dd.MM.yy",
+    "windows": "dd.MM.yyyy",
+    "effective": "dd.MM.yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.am",
+    "cldr": "AM",
+    "windows": "",
+    "effective": "",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.pm",
+    "cldr": "PM",
+    "windows": "",
+    "effective": "",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.abbreviatedMonths",
+    "cldr": [
+      "Jan.",
+      "Feb.",
+      "März",
+      "Apr.",
+      "Mai",
+      "Juni",
+      "Juli",
+      "Aug.",
+      "Sept.",
+      "Okt.",
+      "Nov.",
+      "Dez."
+    ],
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mrz",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mrz",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.abbreviatedGenitiveMonths",
+    "cldr": [
+      "Jan.",
+      "Feb.",
+      "März",
+      "Apr.",
+      "Mai",
+      "Juni",
+      "Juli",
+      "Aug.",
+      "Sept.",
+      "Okt.",
+      "Nov.",
+      "Dez."
+    ],
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mrz",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mrz",
+      "Apr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Okt",
+      "Nov",
+      "Dez"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.abbreviatedDays",
+    "cldr": [
+      "Mo.",
+      "Di.",
+      "Mi.",
+      "Do.",
+      "Fr.",
+      "Sa.",
+      "So."
+    ],
+    "windows": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+    ],
+    "effective": [
+      "Mo",
+      "Di",
+      "Mi",
+      "Do",
+      "Fr",
+      "Sa",
+      "So"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.am",
+    "cldr": "AM",
+    "windows": "",
+    "effective": "",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.pm",
+    "cldr": "PM",
+    "windows": "",
+    "effective": "",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.shortDate",
+    "cldr": "dd.MM.yy",
+    "windows": "dd.MM.yyyy",
+    "effective": "dd.MM.yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.shortDate",
+    "cldr": "dd.MM.yy",
+    "windows": "dd.MM.yyyy",
+    "effective": "dd.MM.yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.shortDate",
+    "cldr": null,
+    "windows": "MM/dd/yyyy",
+    "effective": "MM/dd/yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.longDate",
+    "cldr": null,
+    "windows": "dddd, dd MMMM yyyy",
+    "effective": "dddd, dd MMMM yyyy",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.timeFormat",
+    "cldr": null,
+    "windows": "HH:mm:ss",
+    "effective": "HH:mm:ss",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.am",
+    "cldr": null,
+    "windows": "AM",
+    "effective": "AM",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.pm",
+    "cldr": null,
+    "windows": "PM",
+    "effective": "PM",
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.months",
+    "cldr": null,
+    "windows": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "effective": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.abbreviatedMonths",
+    "cldr": null,
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.genitiveMonths",
+    "cldr": null,
+    "windows": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "effective": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.abbreviatedGenitiveMonths",
+    "cldr": null,
+    "windows": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "effective": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.days",
+    "cldr": null,
+    "windows": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "effective": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.abbreviatedDays",
+    "cldr": null,
+    "windows": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "effective": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.firstDayOfWeek",
+    "cldr": null,
+    "windows": 6,
+    "effective": 6,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.firstWeekOfYear",
+    "cldr": null,
+    "windows": 0,
+    "effective": 0,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.twoDigitYearMax",
+    "cldr": null,
+    "windows": 2049,
+    "effective": 2049,
+    "build": "Windows build 26300.10185",
+    "reason": "P1 Gregorian field comparison; retain measured Windows setting for Automation date conversions."
+  },
+  {
+    "locale": "en-US",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "en-US",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "en-US",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "en-US",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "en-US",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": "/",
+    "effective": "/",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "en-US",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "en-US",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "en-GB",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "en",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "en-GB",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "en-GB",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "en-GB",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": "/",
+    "effective": "/",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "en-GB",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "en-GB",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-CH",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "de",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "de-CH",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-CH",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-CH",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd. MMM. yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "de-CH",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": "’",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "de-CH",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-DE",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "de",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "de-DE",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-DE",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "de-DE",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd. MMM. yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "de-DE",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "de-DE",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "fr-CA",
+    "build": "19045.6456",
+    "reason": "VBA compares accents from the end of the text under LCID 1036 (llvm/audits/text-comparison/2026-12-23-excel-x86-vb6). In the pinned data, fr-CA is the collation with this order; it is otherwise root, like fr."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": "/",
+    "effective": "/",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": " ",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "fr-FR",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "fr-CA",
+    "build": "19045.6456",
+    "reason": "VBA compares accents from the end of the text under every measured French LCID, including 4108 (llvm/audits/text-comparison/2026-12-23-option-compare). In the pinned data, fr-CA is the collation with this order; it is otherwise root, like fr."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": " ",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "fr-CH",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "it-CH",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "root",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "it-CH",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "it-CH",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "it-CH",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "it-CH",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": "’",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "it-CH",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "tr",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": true,
+    "effective": true,
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "P7 accepted number.leadingZero dependency changes FormatCurrency; use reviewed ILZERO."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": ".",
+    "effective": ".",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": ":",
+    "effective": ":",
+    "build": "P7 Excel x64/VB6, Windows 10 19045, 2026-12-20",
+    "reason": "Reviewed effective regional separator from P7 NLS readback; literals inside named patterns retain their own punctuation."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "tr-TR",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "invariant",
+    "field": "collationLocale",
+    "cldr": null,
+    "windows": null,
+    "effective": "root",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit pinned x/text tailoring; Italian uses root because collate.Supported has no Italian tailoring. Collation is independent of formatting, casing and LCID."
+  },
+  {
+    "locale": "invariant",
+    "field": "number.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  },
+  {
+    "locale": "invariant",
+    "field": "currency.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Use the reviewed invariant ILZERO setting; P7 did not capture invariant FormatCurrency."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.mediumDate",
+    "cldr": null,
+    "windows": null,
+    "effective": "dd-MMM-yy",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Reviewed P7 named Medium Date picture (NLS token alphabet). Legacy Format month-name handling is separate from the NLS conversion names; no claim of a general algorithm from this picture."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.mediumTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "hh:mm tt",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Medium Time uses two-digit 12-hour time plus designator. Startup substitutes the effective time separator in this picture."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.shortTime",
+    "cldr": null,
+    "windows": null,
+    "effective": "HH:mm",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 Short Time and FormatDateTime vbShortTime use 24-hour HH:mm, independently of NLS SSHORTTIME. Startup substitutes the effective time separator."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.dateSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": "/",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit invariant separator policy; invariant Format was not captured in P7."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.timeSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ":",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit invariant separator policy; invariant Format was not captured in P7."
+  },
+  {
+    "locale": "invariant",
+    "field": "date.emulateVbaWeekNumberBug",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Enable the measured compatibility path only for the entry point/dialect selected in LOCALE_FORMAT_CONTRACT F4-2; this is not universal DatePart behavior."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.decimalSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ".",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.groupSeparator",
+    "cldr": null,
+    "windows": null,
+    "effective": ",",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.grouping",
+    "cldr": null,
+    "windows": null,
+    "effective": "3;0",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.negativeFormat",
+    "cldr": null,
+    "windows": null,
+    "effective": 1,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.leadingZero",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.digits",
+    "cldr": null,
+    "windows": null,
+    "effective": 2,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "P7 accepted number-field dependency applies to FormatPercent; copy the separately reviewed effective number setting."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.symbol",
+    "cldr": null,
+    "windows": null,
+    "effective": "%",
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit provisional percent policy: suffix % and ILZERO respectively. Percent setters were rejected and the leading-zero probe scaled to 50; neither dependency was isolated. Requires follow-up before Phase 4 acceptance."
+  },
+  {
+    "locale": "invariant",
+    "field": "percent.groupDigits",
+    "cldr": null,
+    "windows": null,
+    "effective": true,
+    "build": "Project policy, Phase 4 contract, 2026-12-20",
+    "reason": "Explicit enabled default for the reviewed nonzero NLS grouping definition. Group sizes remain separate; P7 custom multi-size rendering is algorithm work, not a Boolean default."
+  }
+]

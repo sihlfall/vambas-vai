@@ -1,0 +1,27 @@
+package stdlib
+
+var informationFunctions = [...]Function{
+	{ID: TypeName, Call: SnapshotCall, Module: "Information", Name: "TypeName", Result: Type{Kind: TypeString}, Parameters: []Parameter{variant("Arg")}, Section: "6.1.2.7.1.12"},
+	{ID: IsNumeric, Call: SnapshotCall, Module: "Information", Name: "IsNumeric", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Arg")}, Section: "6.1.2.7.1.8"},
+	{ID: IsDate, Call: SnapshotCall, Module: "Information", Name: "IsDate", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Arg")}, Section: "6.1.2.7.1.3"},
+	{ID: IsObject, Call: SnapshotCall, Module: "Information", Name: "IsObject", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Arg")}, Section: "6.1.2.7.1.9"},
+	{ID: QBColor, Call: SnapshotCall, Module: "Information", Name: "QBColor", Result: Type{Kind: TypeLong},
+		Parameters: []Parameter{{Name: "Color", Type: Type{Kind: TypeInteger}}}, Section: "6.1.2.7.1.10"},
+	{ID: RGB, Call: SnapshotCall, Module: "Information", Name: "RGB", Result: Type{Kind: TypeLong},
+		Parameters: []Parameter{{Name: "Red", Type: Type{Kind: TypeInteger}}, {Name: "Green", Type: Type{Kind: TypeInteger}}, {Name: "Blue", Type: Type{Kind: TypeInteger}}}, Section: "6.1.2.7.1.11"},
+	{ID: IsError, Call: SnapshotCall, Module: "Information", Name: "IsError", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Arg")}, Section: "6.1.2.7.1.5"},
+	{ID: VarType, Module: "Information", Name: "VarType", Result: Type{Kind: TypeInteger},
+		Parameters: []Parameter{variant("VarName")}, Section: "6.1.2.7"},
+	{ID: IsEmpty, Module: "Information", Name: "IsEmpty", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Expression")}, Section: "6.1.2.7"},
+	{ID: IsNull, Module: "Information", Name: "IsNull", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Expression")}, Section: "6.1.2.7"},
+	{ID: IsMissing, Module: "Information", Name: "IsMissing", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Expression")}, Section: "6.1.2.7"},
+	{ID: IsArray, Module: "Information", Name: "IsArray", Result: Type{Kind: TypeBoolean},
+		Parameters: []Parameter{variant("Expression")}, Section: "6.1.2.7"},
+}

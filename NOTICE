@@ -1,0 +1,43 @@
+Paths to Vambas-vai source files in this notice are relative to src/.
+
+Vambas-vai
+Copyright 2025-2026 sihlfall
+
+This product includes software derived from typescript-go
+(https://github.com/microsoft/typescript-go),
+Copyright (c) Microsoft Corporation,
+licensed under the Apache License, Version 2.0.
+
+The following files contain code derived from typescript-go and have been
+modified for Vambas-vai. Each carries a notice naming its upstream source.
+
+  ast/ast.go          internal/ast/ast.go
+  ast/flow.go         internal/ast/flow.go
+  ast/symbol.go       internal/ast/symbol.go
+  binder/binder.go    internal/binder/binder.go
+  binder/flow.go      internal/binder/binder.go
+  collections/set.go  internal/collections/set.go
+  core/pool.go        internal/core/pool.go (since renamed to arena.go)
+  core/text.go        internal/core/text.go
+
+Other parts of the architecture (package boundaries, parser structure, and
+language-service layering) follow typescript-go's design without copying
+its code.
+
+This product includes numeric, date and collation data subsets derived from Unicode CLDR 49,
+Copyright © 2001–2026 Unicode, Inc., under the Unicode License V3
+(SPDX-License-Identifier: Unicode-3.0).
+The original copyright and permission notice is reproduced in
+internal/vbalocale/localedata/LICENSE.unicode. Source provenance is recorded in
+internal/vbalocale/localedata/cldr-49.json and
+internal/vbalocale/collation/cldr-49.json.
+
+The local compiler exploration integration uses Compiler Explorer,
+by Matt Godbolt and contributors:
+https://github.com/compiler-explorer/compiler-explorer
+
+Compiler Explorer is licensed under the BSD 2-Clause License
+(SPDX-License-Identifier: BSD-2-Clause).
+Copyright (c) 2012-2022, Compiler Explorer Authors.
+The integration setup downloads the pinned upstream project separately,
+retaining its LICENSE, AUTHORS.md and CONTRIBUTORS.md files in that checkout.

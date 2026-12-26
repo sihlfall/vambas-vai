@@ -1,0 +1,5 @@
+Public Event KeyDown(ByRef KeyCode As Integer, ByRef Shift As Integer)
+Public Event KeyPress(ByRef KeyAscii As Integer)
+Public Event KeyUp(ByRef KeyCode As Integer, ByRef Shift As Integer)
+Public Event GotFocus()
+Public Event LostFocus()

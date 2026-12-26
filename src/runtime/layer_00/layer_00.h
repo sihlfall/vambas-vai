@@ -1,0 +1,21 @@
+#ifndef VBA_LAYER_00_H
+#define VBA_LAYER_00_H
+#include "basic.h"
+#include "clock.h"
+#include "clock_host.h"
+#include "file_host.h"
+#include "path_host.h"
+#include "currency.h"
+#include "floating.h"
+#include "decimal_type.h"
+#include "strings.h"
+#include "ansi.h"
+#include "locale.h"
+#include "conversion.h"
+#include "comparison.h"
+#include "parse_double.h"
+#include "operators.h"
+#include "case_map.h"
+#include "text_compare.h"
+#include "text_search.h"
+#endif

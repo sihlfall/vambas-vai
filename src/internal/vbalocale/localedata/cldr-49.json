@@ -1,0 +1,3702 @@
+{
+  "schemaVersion": 1,
+  "kind": "cldr-numeric-source",
+  "release": {
+    "version": "49",
+    "archive": "https://www.unicode.org/Public/cldr/49/cldr-common-49.zip",
+    "sha256": "78403d8d6fb1fed6e208bf9001bf5be00bb5abfd9f8110dae062bf49309d6a89",
+    "sha512": "c704a2baf9ce4e28f40e242f8b2fbd0123579bb2c56daaaf8a92d72abd02485a1f60095c3cc4fe89eaf2d5c9f5fd07954c2eaee88839f97e18b1ff37cd62e2d8",
+    "publishedHashes": "https://www.unicode.org/Public/cldr/49/hashes/SHASUM512.txt"
+  },
+  "asOf": "2026-12-19",
+  "files": [
+    {
+      "path": "common/main/de.xml",
+      "sha256": "044e2f18f7da02aa3702b2d7357a975f5552ba0a2b204b4c05896160ad456785"
+    },
+    {
+      "path": "common/main/de_CH.xml",
+      "sha256": "2e2e08054991a84014b8bb4709f2c6eeed55dff87bc415f3ee1bfebc8976d4e8"
+    },
+    {
+      "path": "common/main/de_DE.xml",
+      "sha256": "2d76576ea734a07a447578cf4374c1785394e689ac09ec03aa05b4cd3d0e4030"
+    },
+    {
+      "path": "common/main/en.xml",
+      "sha256": "236d562bcbc207efd012cf721b67ed53b711561f23457656f5d2f60a6e9a32e2"
+    },
+    {
+      "path": "common/main/en_001.xml",
+      "sha256": "5a19f85f9508d9ebadabd6a0914733cd9413dba922c96d4ae4f8cc8640d92dc8"
+    },
+    {
+      "path": "common/main/en_GB.xml",
+      "sha256": "6d056d288cf9624b1a3ea453de8c84757c5dce8153e126e499591214196cad6b"
+    },
+    {
+      "path": "common/main/en_US.xml",
+      "sha256": "642c066a4ccd4b87d642b841aac6b91582b1130d632ef3f44a9996a5910139d3"
+    },
+    {
+      "path": "common/main/fr.xml",
+      "sha256": "e68f020eef0f6edfaf6dc13d2b7b0657c769147fd8a6ca0d4e894e0d07c026a9"
+    },
+    {
+      "path": "common/main/fr_CH.xml",
+      "sha256": "f4608ae6ad4b36c532e258af698f0bcff4bce9b2082a1dd8b908b7a4aaa55b85"
+    },
+    {
+      "path": "common/main/fr_FR.xml",
+      "sha256": "d22da560e3e6971371e57906215eda3fc1030d5569262fdd76441d0ae57a12a0"
+    },
+    {
+      "path": "common/main/it.xml",
+      "sha256": "ce23b3ad04c70a6d2c3917f6f9140bd657bdbcf9a127f929b3f28ea5199d7968"
+    },
+    {
+      "path": "common/main/it_CH.xml",
+      "sha256": "5c41d0b2a596f8c1a876a1a0b2e630d36b588009c2559752747a8eb9b68d9b4b"
+    },
+    {
+      "path": "common/main/root.xml",
+      "sha256": "7447cc014ec93a1425a2ab51e3d2b5cc48e6865c95350caa0fca36cbebcc93e6"
+    },
+    {
+      "path": "common/main/tr.xml",
+      "sha256": "dd5ff1360718392e08419a930606c724a30e07009667a98d3d1823fb0b8ed7c7"
+    },
+    {
+      "path": "common/main/tr_TR.xml",
+      "sha256": "dce2b15c8f12ff18e54a326969bed5539410dcf53268fdf5d278f9d93e24f883"
+    },
+    {
+      "path": "common/supplemental/supplementalData.xml",
+      "sha256": "745150ec1408d50e1a272b65654a5dd645f3e60f5cc2898b576f725b28538d1a"
+    }
+  ],
+  "locales": [
+    {
+      "name": "en-US",
+      "cldrLocale": "en_US",
+      "territory": "US",
+      "inheritance": [
+        "en_US",
+        "en",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ".",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": ",",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "¤#,##0.00",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "¤ #,##0.00",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "USD",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='US']/currency[@iso4217='USD']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "$",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencies/currency[@type='USD']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "M/d/yy",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, MMMM d, y",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "h:mm:ss a",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "January",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "February",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "March",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "April",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "June",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "July",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "August",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "September",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "October",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "November",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "December",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "Jan",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "Feb",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "Mar",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "Apr",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "Jun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "Jul",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "Aug",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "Sep",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "Oct",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "Nov",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "Dec",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "January",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "February",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "March",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "April",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "June",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "July",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "August",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "September",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "October",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "November",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "December",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "Jan",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "Feb",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "Mar",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "Apr",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "Jun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "Jul",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "Aug",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "Sep",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "Oct",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "Nov",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "Dec",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "Monday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "Tuesday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "Wednesday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "Thursday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "Friday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "Saturday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "Sunday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "Mon",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "Tue",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "Wed",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "Thu",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "Fri",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "Sat",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "Sun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "sun",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    AG AS    BD BR BS BT BW BZ    CA CO    DM DO    ET    GT GU    HK HN    ID IL IN IS    JM JP    KE KH KR    LA    MH MM MO MT MX MZ    NI NP    PA PE PH PK PR PT PY    SA SG SV    TH TT TW    UM US    VE VI    WS    YE    ZA ZW']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "1",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='001 GU UM US VI']/@count"
+        }
+      }
+    },
+    {
+      "name": "en-GB",
+      "cldrLocale": "en_GB",
+      "territory": "GB",
+      "inheritance": [
+        "en_GB",
+        "en_001",
+        "en",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ".",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": ",",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "¤#,##0.00",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "¤ #,##0.00",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "GBP",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='GB']/currency[@iso4217='GBP']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "£",
+          "file": "common/main/en.xml",
+          "path": "ldml/numbers/currencies/currency[@type='GBP']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd/MM/y",
+          "file": "common/main/en_GB.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, d MMMM y",
+          "file": "common/main/en_GB.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/en_GB.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "am",
+          "file": "common/main/en_001.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "pm",
+          "file": "common/main/en_001.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "January",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "February",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "March",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "April",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "June",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "July",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "August",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "September",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "October",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "November",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "December",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "Jan",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "Feb",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "Mar",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "Apr",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "Jun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "Jul",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "Aug",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "Sept",
+          "file": "common/main/en_001.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "Oct",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "Nov",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "Dec",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "January",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "February",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "March",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "April",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "June",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "July",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "August",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "September",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "October",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "November",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "December",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "Jan",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "Feb",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "Mar",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "Apr",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "May",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "Jun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "Jul",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "Aug",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "Sept",
+          "file": "common/main/en_001.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "Oct",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "Nov",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "Dec",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "Monday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "Tuesday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "Wednesday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "Thursday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "Friday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "Saturday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "Sunday",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "Mon",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "Tue",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "Wed",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "Thu",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "Fri",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "Sat",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "Sun",
+          "file": "common/main/en.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "de-CH",
+      "cldrLocale": "de_CH",
+      "territory": "CH",
+      "inheritance": [
+        "de_CH",
+        "de",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ".",
+          "file": "common/main/de_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": "'",
+          "file": "common/main/de_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "¤ #,##0.00;¤-#,##0.00",
+          "file": "common/main/de_CH.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "¤ #,##0.00;¤-#,##0.00",
+          "file": "common/main/de_CH.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "CHF",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='CH']/currency[@iso4217='CHF']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "CHF",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencies/currency[@type='CHF']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd.MM.yy",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, d. MMMM y",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "Januar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "Februar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "April",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "August",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "September",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "Oktober",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "November",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "Dezember",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "Jan.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "Feb.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "Apr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "Aug.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "Sept.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "Okt.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "Nov.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "Dez.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "Januar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "Februar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "April",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "August",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "September",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "Oktober",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "November",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "Dezember",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "Jan.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "Feb.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "Apr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "Aug.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "Sept.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "Okt.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "Nov.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "Dez.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "Montag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "Dienstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "Mittwoch",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "Donnerstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "Freitag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "Samstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "Sonntag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "Mo.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "Di.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "Mi.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "Do.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "Fr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "Sa.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "So.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "de-DE",
+      "cldrLocale": "de_DE",
+      "territory": "DE",
+      "inheritance": [
+        "de_DE",
+        "de",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ",",
+          "file": "common/main/de.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": ".",
+          "file": "common/main/de.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/de.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/de.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "EUR",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='DE']/currency[@iso4217='EUR']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "€",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencies/currency[@type='EUR']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd.MM.yy",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, d. MMMM y",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "Januar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "Februar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "April",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "August",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "September",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "Oktober",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "November",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "Dezember",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "Jan.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "Feb.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "Apr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "Aug.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "Sept.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "Okt.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "Nov.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "Dez.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "Januar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "Februar",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "April",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "August",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "September",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "Oktober",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "November",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "Dezember",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "Jan.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "Feb.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "März",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "Apr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "Mai",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "Juni",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "Juli",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "Aug.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "Sept.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "Okt.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "Nov.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "Dez.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "Montag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "Dienstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "Mittwoch",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "Donnerstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "Freitag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "Samstag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "Sonntag",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "Mo.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "Di.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "Mi.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "Do.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "Fr.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "Sa.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "So.",
+          "file": "common/main/de.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "fr-FR",
+      "cldrLocale": "fr_FR",
+      "territory": "FR",
+      "inheritance": [
+        "fr_FR",
+        "fr",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ",",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": " ",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "EUR",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='FR']/currency[@iso4217='EUR']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "€",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencies/currency[@type='EUR']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd/MM/y",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE d MMMM y",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "janvier",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "février",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "avril",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "juillet",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "septembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "octobre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "novembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "décembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "janv.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "févr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "avr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "juil.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "sept.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "oct.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "nov.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "déc.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "janvier",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "février",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "avril",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "juillet",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "septembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "octobre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "novembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "décembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "janv.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "févr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "avr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "juil.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "sept.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "oct.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "nov.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "déc.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "lundi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "mardi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "mercredi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "jeudi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "vendredi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "samedi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "dimanche",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "lun.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "mar.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "mer.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "jeu.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "ven.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "sam.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "dim.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "fr-CH",
+      "cldrLocale": "fr_CH",
+      "territory": "CH",
+      "inheritance": [
+        "fr_CH",
+        "fr",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ",",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": "'",
+          "file": "common/main/fr_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "currencyDecimal": {
+          "value": ".",
+          "file": "common/main/fr_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/currencyDecimal"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "#,##0.00 ¤",
+          "file": "common/main/fr.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "CHF",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='CH']/currency[@iso4217='CHF']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "CHF",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencies/currency[@type='CHF']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd.MM.yy",
+          "file": "common/main/fr_CH.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, d MMMM y",
+          "file": "common/main/fr_CH.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "janvier",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "février",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "avril",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "juillet",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "septembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "octobre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "novembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "décembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "janv.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "févr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "avr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "juil.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "sept.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "oct.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "nov.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "déc.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "janvier",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "février",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "avril",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "juillet",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "septembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "octobre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "novembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "décembre",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "janv.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "févr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "mars",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "avr.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "mai",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "juin",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "juil.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "août",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "sept.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "oct.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "nov.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "déc.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "lundi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "mardi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "mercredi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "jeudi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "vendredi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "samedi",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "dimanche",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "lun.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "mar.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "mer.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "jeu.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "ven.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "sam.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "dim.",
+          "file": "common/main/fr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "it-CH",
+      "cldrLocale": "it_CH",
+      "territory": "CH",
+      "inheritance": [
+        "it_CH",
+        "it",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ".",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": "'",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "2",
+          "file": "common/main/it.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "¤ #,##0.00;¤-#,##0.00",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "¤ #,##0.00;¤-#,##0.00",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "CHF",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='CH']/currency[@iso4217='CHF']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "CHF",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencies/currency[@type='CHF']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='CHF']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "dd.MM.yy",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "EEEE, d MMMM y",
+          "file": "common/main/it_CH.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "AM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "PM",
+          "file": "common/main/root.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "gennaio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "febbraio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "marzo",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "aprile",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "maggio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "giugno",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "luglio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "agosto",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "settembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "ottobre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "novembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "dicembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "gen",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "feb",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "mar",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "apr",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "mag",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "giu",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "lug",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "ago",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "set",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "ott",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "nov",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "dic",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "gennaio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "febbraio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "marzo",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "aprile",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "maggio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "giugno",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "luglio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "agosto",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "settembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "ottobre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "novembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "dicembre",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "gen",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "feb",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "mar",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "apr",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "mag",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "giu",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "lug",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "ago",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "set",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "ott",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "nov",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "dic",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "lunedì",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "martedì",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "mercoledì",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "giovedì",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "venerdì",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "sabato",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "domenica",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "lun",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "mar",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "mer",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "gio",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "ven",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "sab",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "dom",
+          "file": "common/main/it.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "4",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='    AD AN AT AX    BE BG    CH CZ    DE DK    EE ES    FI FJ FO FR    GB GF GG GI GP GR    HU    IE IM IS IT    JE    LI LT LU    MC MQ    NL NO    PL PT    RE RU    SE SJ SK SM    VA']/@count"
+        }
+      }
+    },
+    {
+      "name": "tr-TR",
+      "cldrLocale": "tr_TR",
+      "territory": "TR",
+      "inheritance": [
+        "tr_TR",
+        "tr",
+        "root"
+      ],
+      "fields": {
+        "numberingSystem": {
+          "value": "latn",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/defaultNumberingSystem"
+        },
+        "decimal": {
+          "value": ",",
+          "file": "common/main/tr.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/decimal"
+        },
+        "group": {
+          "value": ".",
+          "file": "common/main/tr.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/group"
+        },
+        "plusSign": {
+          "value": "+",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/plusSign"
+        },
+        "minusSign": {
+          "value": "-",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/symbols[@numberSystem='latn']/minusSign"
+        },
+        "minimumGroupingDigits": {
+          "value": "1",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/minimumGroupingDigits"
+        },
+        "decimalPattern": {
+          "value": "#,##0.###",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/decimalFormats[@numberSystem='latn']/decimalFormatLength[not(@type)]/decimalFormat[not(@type)]/pattern[not(@type)][not(@alt)]"
+        },
+        "currencyPattern": {
+          "value": "¤#,##0.00",
+          "file": "common/main/tr.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[not(@alt)]"
+        },
+        "currencyAlphaPattern": {
+          "value": "¤ #,##0.00",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencyFormatLength[not(@type)]/currencyFormat[@type='standard']/pattern[@alt='alphaNextToNumber']"
+        },
+        "beforeCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/currencyMatch"
+        },
+        "beforeCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/surroundingMatch"
+        },
+        "beforeCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/beforeCurrency/insertBetween"
+        },
+        "afterCurrency.currencyMatch": {
+          "value": "[[:^S:]&[:^Z:]]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/currencyMatch"
+        },
+        "afterCurrency.surroundingMatch": {
+          "value": "[:digit:]",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/surroundingMatch"
+        },
+        "afterCurrency.insertBetween": {
+          "value": " ",
+          "file": "common/main/root.xml",
+          "path": "ldml/numbers/currencyFormats[@numberSystem='latn']/currencySpacing/afterCurrency/insertBetween"
+        },
+        "currencyCode": {
+          "value": "TRY",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/region[@iso3166='TR']/currency[@iso4217='TRY']/@iso4217"
+        },
+        "currencySymbol": {
+          "value": "₺",
+          "file": "common/main/tr.xml",
+          "path": "ldml/numbers/currencies/currency[@type='TRY']/symbol[not(@alt)]"
+        },
+        "currencyDigits": {
+          "value": "2",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@digits"
+        },
+        "currencyRounding": {
+          "value": "0",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/currencyData/fractions/info[@iso4217='DEFAULT']/@rounding"
+        },
+        "date.shortDate": {
+          "value": "d.MM.y",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='short']/dateFormat/pattern"
+        },
+        "date.longDate": {
+          "value": "d MMMM y EEEE",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dateFormats/dateFormatLength[@type='full']/dateFormat/pattern"
+        },
+        "date.timeFormat": {
+          "value": "HH:mm:ss",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/timeFormats/timeFormatLength[@type='medium']/timeFormat/pattern"
+        },
+        "date.am": {
+          "value": "ÖÖ",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='am']"
+        },
+        "date.pm": {
+          "value": "ÖS",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/dayPeriods/dayPeriodContext[@type='format']/dayPeriodWidth[@type='abbreviated']/dayPeriod[@type='pm']"
+        },
+        "date.months.1": {
+          "value": "Ocak",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.months.2": {
+          "value": "Şubat",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.months.3": {
+          "value": "Mart",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.months.4": {
+          "value": "Nisan",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.months.5": {
+          "value": "Mayıs",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.months.6": {
+          "value": "Haziran",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.months.7": {
+          "value": "Temmuz",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.months.8": {
+          "value": "Ağustos",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.months.9": {
+          "value": "Eylül",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.months.10": {
+          "value": "Ekim",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.months.11": {
+          "value": "Kasım",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.months.12": {
+          "value": "Aralık",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedMonths.1": {
+          "value": "Oca",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedMonths.2": {
+          "value": "Şub",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedMonths.3": {
+          "value": "Mar",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedMonths.4": {
+          "value": "Nis",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedMonths.5": {
+          "value": "May",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedMonths.6": {
+          "value": "Haz",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedMonths.7": {
+          "value": "Tem",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedMonths.8": {
+          "value": "Ağu",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedMonths.9": {
+          "value": "Eyl",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedMonths.10": {
+          "value": "Eki",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedMonths.11": {
+          "value": "Kas",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedMonths.12": {
+          "value": "Ara",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.genitiveMonths.1": {
+          "value": "Ocak",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='1']"
+        },
+        "date.genitiveMonths.2": {
+          "value": "Şubat",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='2']"
+        },
+        "date.genitiveMonths.3": {
+          "value": "Mart",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='3']"
+        },
+        "date.genitiveMonths.4": {
+          "value": "Nisan",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='4']"
+        },
+        "date.genitiveMonths.5": {
+          "value": "Mayıs",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='5']"
+        },
+        "date.genitiveMonths.6": {
+          "value": "Haziran",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='6']"
+        },
+        "date.genitiveMonths.7": {
+          "value": "Temmuz",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='7']"
+        },
+        "date.genitiveMonths.8": {
+          "value": "Ağustos",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='8']"
+        },
+        "date.genitiveMonths.9": {
+          "value": "Eylül",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='9']"
+        },
+        "date.genitiveMonths.10": {
+          "value": "Ekim",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='10']"
+        },
+        "date.genitiveMonths.11": {
+          "value": "Kasım",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='11']"
+        },
+        "date.genitiveMonths.12": {
+          "value": "Aralık",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='wide']/month[@type='12']"
+        },
+        "date.abbreviatedGenitiveMonths.1": {
+          "value": "Oca",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='1']"
+        },
+        "date.abbreviatedGenitiveMonths.2": {
+          "value": "Şub",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='2']"
+        },
+        "date.abbreviatedGenitiveMonths.3": {
+          "value": "Mar",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='3']"
+        },
+        "date.abbreviatedGenitiveMonths.4": {
+          "value": "Nis",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='4']"
+        },
+        "date.abbreviatedGenitiveMonths.5": {
+          "value": "May",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='5']"
+        },
+        "date.abbreviatedGenitiveMonths.6": {
+          "value": "Haz",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='6']"
+        },
+        "date.abbreviatedGenitiveMonths.7": {
+          "value": "Tem",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='7']"
+        },
+        "date.abbreviatedGenitiveMonths.8": {
+          "value": "Ağu",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='8']"
+        },
+        "date.abbreviatedGenitiveMonths.9": {
+          "value": "Eyl",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='9']"
+        },
+        "date.abbreviatedGenitiveMonths.10": {
+          "value": "Eki",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='10']"
+        },
+        "date.abbreviatedGenitiveMonths.11": {
+          "value": "Kas",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='11']"
+        },
+        "date.abbreviatedGenitiveMonths.12": {
+          "value": "Ara",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/months/monthContext[@type='format']/monthWidth[@type='abbreviated']/month[@type='12']"
+        },
+        "date.days.1": {
+          "value": "Pazartesi",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='mon']"
+        },
+        "date.days.2": {
+          "value": "Salı",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='tue']"
+        },
+        "date.days.3": {
+          "value": "Çarşamba",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='wed']"
+        },
+        "date.days.4": {
+          "value": "Perşembe",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='thu']"
+        },
+        "date.days.5": {
+          "value": "Cuma",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='fri']"
+        },
+        "date.days.6": {
+          "value": "Cumartesi",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sat']"
+        },
+        "date.days.7": {
+          "value": "Pazar",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='wide']/day[@type='sun']"
+        },
+        "date.abbreviatedDays.1": {
+          "value": "Pzt",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='mon']"
+        },
+        "date.abbreviatedDays.2": {
+          "value": "Sal",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='tue']"
+        },
+        "date.abbreviatedDays.3": {
+          "value": "Çar",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='wed']"
+        },
+        "date.abbreviatedDays.4": {
+          "value": "Per",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='thu']"
+        },
+        "date.abbreviatedDays.5": {
+          "value": "Cum",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='fri']"
+        },
+        "date.abbreviatedDays.6": {
+          "value": "Cmt",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sat']"
+        },
+        "date.abbreviatedDays.7": {
+          "value": "Paz",
+          "file": "common/main/tr.xml",
+          "path": "ldml/dates/calendars/calendar[@type='gregorian']/days/dayContext[@type='format']/dayWidth[@type='abbreviated']/day[@type='sun']"
+        },
+        "date.firstDayOfWeek": {
+          "value": "mon",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/firstDay[@territories='    001    AD AE AI AL AM AN AR AT AU AX AZ    BA BE BG BM BN BY    CH CL CM CN CR CY CZ    DE DK    EC EE ES    FI FJ FO FR    GB GE GF GP GR    HR HU    IE IT    KG KZ    LB LI LK LT LU LV    MC MD ME MK MN MQ MY    NL NO NZ    PL    RE RO RS RU    SE SI SK SM    TJ TM TR    UA UY UZ    VA VN    XK']/@day"
+        },
+        "date.firstWeekOfYear": {
+          "value": "1",
+          "file": "common/supplemental/supplementalData.xml",
+          "path": "supplementalData/weekData/minDays[@territories='001 GU UM US VI']/@count"
+        }
+      }
+    }
+  ]
+}

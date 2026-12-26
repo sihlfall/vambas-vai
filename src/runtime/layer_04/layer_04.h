@@ -1,0 +1,21 @@
+#ifndef VBA_LAYER_04_H
+#define VBA_LAYER_04_H
+#include "../layer_03/layer_03.h"
+#include "object_factory.h"
+#include "command.h"
+#include "control.h"
+#include "debug.h"
+#include "files.h"
+#include "information.h"
+#include "interaction.h"
+#include "stdlib_arrays.h"
+#include "stdlib_datetime.h"
+#include "stdlib_financial.h"
+#include "stdlib_format.h"
+#include "stdlib_math.h"
+#include "testing.h"
+#include "collection_native.h"
+#include "dictionary_native.h"
+#include "ui.h"
+#include "ui_host.h"
+#endif

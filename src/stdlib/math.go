@@ -1,0 +1,28 @@
+package stdlib
+
+var mathFunctions = [...]Function{
+	{ID: Randomize, Call: SnapshotCall, Module: "Math", Name: "Randomize", Result: Type{Kind: TypeVoid},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeVariant}, Optional: true}}, Section: "6.1.2.10"},
+	{ID: Rnd, Call: SnapshotCall, Module: "Math", Name: "Rnd", Result: Type{Kind: TypeSingle},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeVariant}, Optional: true}}, Section: "6.1.2.10.1.6"},
+	{ID: Round, Call: SnapshotCall, Module: "Math", Name: "Round", Result: Type{Kind: TypeVariant},
+		Parameters: []Parameter{variant("Number"), {Name: "NumDigitsAfterDecimal", Type: Type{Kind: TypeLong}, Optional: true, Default: number("0")}}, Section: "6.1.2.10.1.7"},
+	{ID: Abs, Call: SnapshotCall, Module: "Math", Name: "Abs", Result: Type{Kind: TypeVariant},
+		Parameters: []Parameter{variant("Number")}, Section: "6.1.2.10.1.1"},
+	{ID: Sgn, Call: SnapshotCall, Module: "Math", Name: "Sgn", Result: Type{Kind: TypeVariant},
+		Parameters: []Parameter{variant("Number")}, Section: "6.1.2.10.1.8"},
+	{ID: Atn, Call: SnapshotCall, Module: "Math", Name: "Atn", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.2"},
+	{ID: Cos, Call: SnapshotCall, Module: "Math", Name: "Cos", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.3"},
+	{ID: Exp, Call: SnapshotCall, Module: "Math", Name: "Exp", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.4"},
+	{ID: Log, Call: SnapshotCall, Module: "Math", Name: "Log", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.5"},
+	{ID: Sin, Call: SnapshotCall, Module: "Math", Name: "Sin", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.9"},
+	{ID: Sqr, Call: SnapshotCall, Module: "Math", Name: "Sqr", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.10"},
+	{ID: Tan, Call: SnapshotCall, Module: "Math", Name: "Tan", Result: Type{Kind: TypeDouble},
+		Parameters: []Parameter{{Name: "Number", Type: Type{Kind: TypeDouble}}}, Section: "6.1.2.10.1.11"},
+}

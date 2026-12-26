@@ -1,0 +1,16 @@
+{
+  "release": "20250709",
+  "llvm": "20.1.8",
+  "crt": "ucrt",
+  "source": "https://github.com/mstorsjo/llvm-mingw/releases/tag/20250709",
+  "windows": {
+    "amd64": {
+      "archive": "llvm-mingw-20250709-ucrt-x86_64.zip",
+      "sha256": "82babcd6aae4dc3606e8e0471d816989c384b4bf86a139f184a8b4a1b2c2758d"
+    },
+    "386": {
+      "archive": "llvm-mingw-20250709-ucrt-i686.zip",
+      "sha256": "2e0329a4662710491320f012b61027f504b4e5666b08cb9380fd47e7eb99f75a"
+    }
+  }
+}

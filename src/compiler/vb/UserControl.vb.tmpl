@@ -1,0 +1,340 @@
+{{- if .Hosted -}}
+{{- if .ExclusiveValue}}
+Implements VB.VambasOptionValue
+{{- end}}
+{{- if .HasArrays}}
+Implements VB.VambasControlGroup
+{{- end}}
+{{end -}}
+Private WithEvents VambasSiteControl As VB.UserControl
+{{if .Hosted -}}
+Private WithEvents VambasSiteExtender As VB.VBControlExtender
+Private VambasLoaded As Boolean
+Private VambasShown As Boolean
+Private VambasInitializing As Boolean
+Private VambasSized As Boolean
+{{- range .FocusEvents}}
+Public Event {{.}}()
+{{- end}}
+{{- end}}
+{{- range .ControlArrays}}
+Private VambasGroup{{.Name}} As {{.Type}}
+{{- end}}
+{{- range .Controls}}
+Private {{if .WithEvents}}WithEvents {{end}}VambasControl{{.Name}} As {{.Type}}
+{{- end}}
+{{- range .Controls}}
+{{- if and .Getter (not .Indexed)}}
+Private Property Get {{.PublicName}}() As {{if .Local}}VB.VBControlExtender{{else}}{{.Type}}{{end}}
+{{- if $.Hosted}}
+    Set {{.PublicName}} = VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}
+{{- end}}
+End Property
+{{- end}}
+{{- end}}
+{{- range .ControlArrays}}
+Private Property Get {{.Name}}() As {{.Type}}
+{{- if $.Hosted}}
+    Set {{.Name}} = VambasGroup{{.Name}}
+{{- end}}
+End Property
+{{- end}}
+{{- if .ImplicitControls}}
+Private Property Get Controls() As VB.ControlsCollection
+{{- if .Hosted}}
+    Set Controls = VambasHost.Controls
+{{- end}}
+End Property
+{{- end}}
+
+{{- if .ExclusiveValue}}
+Private Property Get VambasOptionValue_Selected() As Boolean
+    VambasOptionValue_Selected = Me.Value
+End Property
+Private Property Let VambasOptionValue_Selected(ByVal selected As Boolean)
+    Me.Value = selected
+End Property
+Private Property Get VambasOptionValue_Container() As Object
+    Set VambasOptionValue_Container = Extender.Container
+End Property
+{{- end}}
+
+Private Property Get Ambient() As VB.AmbientProperties
+{{- if .Hosted}}
+    If VambasInitializing Then VBA.Err.Raise 398, , "Client Site not available"
+    Set Ambient = VambasHost.Ambient
+{{- end}}
+End Property
+Private Property Get Extender() As VB.VBControlExtender
+{{- if .Hosted}}
+    If VambasInitializing Then VBA.Err.Raise 398, , "Client Site not available"
+    Set Extender = VambasHost.Extender
+{{- end}}
+End Property
+Private Sub VambasDraw(ByVal method As Integer, ByVal flags As Integer, ByVal X1 As Single, ByVal Y1 As Single, ByVal X2 As Single, ByVal Y2 As Single, ByVal color As Long, ByVal startAngle As Single, ByVal endAngle As Single, ByVal aspect As Single)
+{{- if .Hosted}}
+    VambasHost.VambasDraw method, flags, X1, Y1, X2, Y2, color, startAngle, endAngle, aspect
+{{- end}}
+End Sub
+Private Sub VambasPrint(ByVal kind As Integer, ByVal value As Variant)
+{{- if .Hosted}}
+    VambasHost.VambasPrint kind, value
+{{- end}}
+End Sub
+{{- if .ImplicitDC}}
+Private Property Get hDC() As LongPtr
+{{- if .Hosted}}
+    hDC = UserControl.hDC
+{{- end}}
+End Property
+{{- end}}
+{{- if .ImplicitWindow}}
+Private Property Get hWnd() As LongPtr
+{{- if .Hosted}}
+    hWnd = UserControl.hWnd
+{{- end}}
+End Property
+{{- end}}
+{{- if .Hosted}}
+Friend Property Get VambasExtender() As VB.VBControlExtender
+    Set VambasExtender = VambasHost.Extender
+End Property
+{{- if .Container}}
+Friend Property Get VambasSurface() As VB.PictureBox
+    Set VambasSurface = VambasHost.VambasSurface
+End Property
+{{- end}}
+' Runs in place of UserControl_Initialize when the class is instantiated.
+Private Sub VambasInitialize()
+    Dim surface As VB.PictureBox, displayName As String, Index As Integer, reference As VB.VBControlExtender
+    If VB.VambasTakeSite(surface, displayName, Index, reference) Then
+        VambasInitializing = True
+        VambasHost.VambasInitializing = True
+        VambasAttach surface, displayName, Index, reference
+{{- if .Controls}}
+        surface.VambasDesigning = True
+        VambasCreateControls surface
+        surface.VambasDesigning = False
+{{- end}}
+    End If
+{{- if .Initialize}}
+{{- if .HasArrays}}
+    Dim number As Long, origin As String, description As String, help As String, context As Long
+    VB.VambasBeginHost Me
+    On Error GoTo failed
+{{- end}}
+    UserControl_Initialize
+{{- if .HasArrays}}
+    On Error GoTo 0
+    VB.VambasEndHost
+{{- end}}
+{{- end}}
+    VambasInitializing = False
+    VambasHost.VambasInitializing = False
+{{- if and .Initialize .HasArrays}}
+    Exit Sub
+failed:
+    number = VBA.Err.Number: origin = VBA.Err.Source: description = VBA.Err.Description: help = VBA.Err.HelpFile: context = VBA.Err.HelpContext
+    VB.VambasEndHost
+    VBA.Err.Raise number, origin, description, help, context
+{{- end}}
+End Sub
+Private Sub VambasAttach(ByVal surface As VB.PictureBox, ByVal displayName As String, ByVal Index As Integer, ByVal reference As VB.VBControlExtender)
+    If Not (reference Is Nothing) Then VambasHost.VambasUseExtender reference
+    Set VambasSiteControl = VambasHost
+    Set VambasSiteExtender = VambasHost.Extender
+    VambasHost.VambasAttach surface, displayName, Index, Me, {{if .Alignable}}True{{else}}False{{end}}, {{if .DefaultBinding}}True{{else}}False{{end}}, {{if .CanFocus}}True{{else}}False{{end}}, {{if .HasDC}}True{{else}}False{{end}}, {{if .Paint}}True{{else}}False{{end}}, {{if .DefaultCancel}}True{{else}}False{{end}}, {{if .Container}}True{{else}}False{{end}}
+{{- if .ExclusiveValue}}
+    VambasHost.VambasUseOptionValue
+{{- end}}
+{{- if .ForwardFocus}}
+    surface.VambasForwardFocus
+{{- end}}
+{{- if .Unclipped}}
+    surface.VambasNoClipControls
+{{- end}}
+{{- if .HitTest}}
+    surface.VambasEnableHitTest {{if .Windowless}}True{{else}}False{{end}}
+{{- end}}
+{{- range .Surface}}
+    {{.Member}} = {{.Value}}
+{{- end}}
+{{- if .Invisible}}
+    surface.VambasHideRuntime
+{{- end}}
+{{- range .Defaults}}
+{{- if eq .Member "ScaleMode"}}
+    VambasHost.Extender.ScaleMode = {{.Value}}
+{{- else}}
+    If reference Is Nothing Then {{.ControlInitializer "Me" true}}
+{{- end}}
+{{- end}}
+End Sub
+{{- if .Controls}}
+' The saved bounds are in twips. Controls without a UserControl of their own get
+' them before they are attached to a container with another scale. A line's ends
+' are in the units of its container, so that it needs the container first.
+Private Sub VambasCreateControls(ByVal surface As VB.PictureBox)
+{{- if .HasLocalControls}}
+    Dim VambasPropertyBag As VB.PropertyBag
+{{- end}}
+{{- range .ControlArrays}}
+    Set VambasGroup{{.Name}} = New {{.Type}}
+    VambasHost.Controls.VambasRegisterGroup "{{.Name}}", VambasGroup{{.Name}}
+{{- end}}
+{{- range $control := .Controls}}
+{{- if .Local}}
+    VB.VambasPrepareSite {{.Parent}}.AddPictureBox(), "{{.PublicName}}"{{if .Indexed}}, {{.Index}}{{end}}
+    Set VambasControl{{.Name}} = New {{.Type}}
+{{- else}}
+    Set VambasControl{{.Name}} = New {{.Type}}
+{{- if eq .Type "VB.Line"}}
+    {{.Parent}}.AttachChild VambasControl{{.Name}}
+{{- end}}
+    VambasControl{{.Name}}.VambasIdentify "{{.PublicName}}", {{if .Indexed}}{{.Index}}{{else}}-1{{end}}
+{{- end}}
+    VambasHost.Controls.VambasRegister VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}, {{.Indexed}}, {{.Getter}}
+{{- if .Indexed}}
+    VambasGroup{{.PublicName}}.VambasAdd {{.Index}}, VambasControl{{.Name}}{{if .Local}}.VambasExtender{{end}}, {{.Before}}
+{{- end}}
+{{- range .Properties}}
+    {{.ControlInitializer (printf "VambasControl%s" $control.Name) $control.Local}}
+{{- end}}
+{{- if .Local}}
+{{- if .Extent}}
+    VambasControl{{.Name}}.VambasResize
+{{- end}}
+    Set VambasPropertyBag = New VB.PropertyBag
+{{- range .Persisted}}
+    VambasPropertyBag.VambasAdd {{.Member}}, {{.Value}}
+{{- end}}
+    VambasControl{{.Name}}.VambasReadProperties VambasPropertyBag
+{{- else if ne .Type "VB.Line"}}
+    {{.Parent}}.AttachChild VambasControl{{.Name}}
+{{- end}}
+{{- end}}
+End Sub
+{{- end}}
+{{- if .HasArrays}}
+Private Function VambasControlGroup_ChangeElement(ByVal element As Object, ByVal loading As Boolean, ByVal owner As Object, ByVal controls As VB.ControlsCollection) As Boolean
+    VambasControlGroup_ChangeElement = VambasChangeElement(element, loading)
+End Function
+' Load and Unload for the arrays of this control and of the controls inside it.
+Friend Function VambasChangeElement(ByVal element As Object, ByVal loading As Boolean) As Boolean
+    Dim group As VB.VambasControlGroup
+{{- range .ControlArrays}}
+    Set group = VambasGroup{{.Name}}
+    If Not (group Is Nothing) Then VambasChangeElement = group.ChangeElement(element, loading, Me, VambasHost.Controls)
+    If VambasChangeElement Then Exit Function
+{{- end}}
+{{- range .Controls}}
+{{- if and .Local .HasArrays (not .Indexed)}}
+    If Not (VambasControl{{.Name}} Is Nothing) Then VambasChangeElement = VambasControl{{.Name}}.VambasChangeElement(element, loading)
+    If VambasChangeElement Then Exit Function
+{{- end}}
+{{- end}}
+End Function
+{{- end}}
+' The first Resize. It precedes ReadProperties if the designer file also has the
+' control's extent, as files saved by VB6 do.
+Friend Sub VambasResize()
+    VambasSized = True
+    VambasLoaded = True
+{{- if .Resize}}
+    UserControl_Resize
+{{- end}}
+End Sub
+Friend Property Get VambasHasExtent() As Boolean
+    VambasHasExtent = VambasSized
+End Property
+Friend Sub VambasReadProperties(ByVal bag As VB.PropertyBag)
+{{- if .Read}}
+    UserControl_ReadProperties bag
+{{- end}}
+    VambasFinishControlLoad
+End Sub
+Friend Sub VambasWriteProperties(ByVal bag As VB.PropertyBag)
+{{- if .Write}}
+    UserControl_WriteProperties bag
+{{- end}}
+End Sub
+' Ends hosting while the program still holds this control.
+Friend Sub VambasDetach()
+    VambasFireHide
+    Set VambasSiteExtender = Nothing
+    VambasHost.VambasDetach
+End Sub
+Friend Sub VambasInitProperties()
+{{- if .Init}}
+    UserControl_InitProperties
+{{- end}}
+    VambasFinishControlLoad
+End Sub
+Private Sub VambasFinishControlLoad()
+    VambasHost.VambasControlLoaded
+    If VambasLoaded Then Exit Sub
+    VambasLoaded = True
+{{- if .Resize}}
+    UserControl_Resize
+{{- end}}
+End Sub
+Private Sub VambasSiteExtender_Resize()
+{{- if .Resize}}
+    If VambasLoaded Then UserControl_Resize
+{{- end}}
+End Sub
+{{- if .Mnemonic}}
+Private Sub UserControl_VambasControlInfo(ByRef handled As Boolean, ByRef count As Integer, ByRef table As LongPtr, ByRef flags As Long)
+#If VBA7 Then
+    IOleControlVB_GetControlInfo handled, count, table, flags
+#Else
+    Dim nativeTable As Long
+    IOleControlVB_GetControlInfo handled, count, nativeTable, flags
+    table = nativeTable
+#End If
+End Sub
+Private Sub UserControl_VambasMnemonic(ByRef handled As Boolean, ByVal window As LongPtr, ByVal message As Long, ByVal key As LongPtr, ByVal data As LongPtr, ByVal shift As Long)
+    IOleControlVB_OnMnemonic handled, window, message, key, data, shift
+End Sub
+{{- end}}
+{{- range .FocusEvents}}
+Private Sub VambasSiteExtender_{{.}}()
+    RaiseEvent {{.}}
+End Sub
+{{- end}}
+' Show and Hide depend on the control's own Visible property, not on its
+' containers or the form.
+Private Sub VambasSiteExtender_VambasShow()
+    If VambasShown Then Exit Sub
+    VambasShown = True
+{{- if .Show}}
+    UserControl_Show
+{{- end}}
+End Sub
+Private Sub VambasSiteExtender_VambasHide()
+    VambasFireHide
+End Sub
+Private Sub VambasFireHide()
+    If Not VambasShown Then Exit Sub
+    VambasShown = False
+{{- if .Hide}}
+    UserControl_Hide
+{{- end}}
+End Sub
+' Runs in place of UserControl_Terminate. The inner controls end after it.
+Private Sub VambasTerminate()
+    VambasFireHide
+{{- if .Terminate}}
+    UserControl_Terminate
+{{- end}}
+{{- if .Controls}}
+    VambasHost.VambasForgetControls
+{{- end}}
+{{- range .Controls}}
+    Set VambasControl{{.Name}} = Nothing
+{{- end}}
+{{- range .ControlArrays}}
+    If Not (VambasGroup{{.Name}} Is Nothing) Then VambasGroup{{.Name}}.VambasClear
+{{- end}}
+End Sub
+{{- end}}
